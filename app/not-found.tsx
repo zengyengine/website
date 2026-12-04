@@ -1,0 +1,1 @@
+export default function NotFound() {return <main id="main" className="home"><h1>Page not found</h1><p>This page is not in the documentation snapshot.</p><a href="/learn">Return to documentation →</a></main>;}
