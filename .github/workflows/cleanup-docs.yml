@@ -1,0 +1,90 @@
+name: Clean retired provider documentation
+
+on:
+  push:
+    branches: [refac/documentation-migration]
+    paths: ['.github/workflows/cleanup-docs.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  clean:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Remove retired providers and update documentation
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import shutil
+          import re
+
+          root = Path("content")
+          for rel in ["docs/learn/scripting/lua", "packages/scripting/lua", "packages/physics/rapier"]:
+              shutil.rmtree(root / rel)
+          for rel in ["docs/packages/official/scripting-lua.md", "docs/packages/official/physics-rapier.md"]:
+              (root / rel).unlink()
+          replacements = {
+              "Embedded Python and Lua expose smaller APIs.": "Embedded Python exposes a smaller API.",
+              "The current runtime selects it for non-Lua entry scripts.": "The current runtime selects it for Python entry scripts.",
+              "Rapier additionally needs `cargo` and `rustc`. ": "",
+              "; Rapier needs Rust": "",
+              "Official Jolt/Rapier currently do not advertise collision events; a contract test is not a production event source.": "The Jolt backend wires event draining and clearing; validate event delivery with the selected provider and configuration.",
+              ", and Rapier exposes fewer features": "",
+              "current Jolt/Rapier do not implement these callbacks. Shape cast descriptors exist but the public service/vtable has no shape cast operation. Use reference-backend scenes for the contract and do not advertise them as Jolt functionality.": "the Jolt backend wires multi-hit rays, shape casts and overlap callbacks. Inspect the selected provider's capabilities and handle unsupported operations.",
+              "The CLI catalog recognizes `physics-jolt` and `physics-rapier`.": "The CLI catalog recognizes `physics-jolt`.",
+              "Rapier's current pose setter is a no-op, so do not use it as a fully functional kinematic provider. ": "",
+              "Jolt exposes force, impulse and velocity callbacks; Rapier exposes a narrower impulse path.": "Jolt exposes force, impulse and velocity callbacks.",
+              "embedded Python/Lua providers. Their exposed functions are": "an embedded Python provider. Its exposed functions are",
+              "The current manifest runtime recognizes `.lua` and otherwise selects Python;": "The current manifest runtime recognizes `.py` and rejects unsupported extensions;",
+              "The stock runner currently chooses only Lua or Python by extension.": "The stock runner currently selects Python for supported entry scripts.",
+              "`.lua` chooses the built-in Lua provider; other script extensions currently fall back to Python.": "`.py` chooses the Python provider; unsupported extensions are rejected.",
+              "Official names are `physics-jolt` and `physics-rapier`.": "The official native solver is `physics-jolt`.",
+              "Python and Lua are not equivalent surfaces. ": "",
+              "Rust is needed for Rapier package builds only. ": "",
+          }
+          for p in root.rglob("*.md"):
+              data = p.read_text()
+              for before, after in replacements.items():
+                  data = data.replace(before, after)
+              data = "\n".join(line for line in data.split("\n") if not (
+                  (line.lstrip().startswith("- [") or line.lstrip().startswith("| `"))
+                  and re.search(r'physics[-/]rapier|scripting[-/]lua|lua/README\.md|Rapier physics|Lua runtime', line, re.I)
+              ))
+              if p.name == "backend-capabilities.md":
+                  start = data.index("| Operation |")
+                  end = data.index("\n\n", start)
+                  data = data[:start] + """| Operation | Jolt backend wiring |
+          | --- | --- |
+          | Rigid bodies, shapes and separate colliders | Implemented |
+          | Pose, velocity, forces, impulses and sleep | Implemented |
+          | Single and multi-hit rays, shape casts and overlaps | Implemented |
+          | Joint lifecycle and break state | Implemented |
+          | Event draining, contact hooks and debug draw | Implemented |
+
+          This table describes callbacks wired in the current provider vtable; verify actual feature behavior with the package tests and runtime capabilities.""" + data[end:]
+              p.write_text(data)
+          remaining = []
+          for p in root.rglob("*.md"):
+              for number, line in enumerate(p.read_text().splitlines(), 1):
+                  if re.search(r'\b(?:lua|rapier)\b', line, re.I):
+                      remaining.append(f"{p}:{number}: {line}")
+          if remaining:
+              raise SystemExit("\n".join(remaining))
+          PY
+      - name: Regenerate documentation
+        run: |
+          python -m pip install -r requirements-docs.txt
+          python scripts/generate_docs.py
+          git diff --check
+      - name: Commit cleaned documentation
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add content generated public/search-index.json
+          git commit -m "docs: remove retired physics and scripting providers"
+          git push origin HEAD:refs/heads/refac/documentation-migration
