@@ -2,7 +2,7 @@ name: Refresh migration documentation
 on:
   push:
     branches: [refac/documentation-migration]
-    paths: ['.github/workflows/refresh-migration-docs.yml']
+    paths: ['.github/workflows/refresh-migration-docs.yml', 'content/docs/**']
 permissions:
   contents: write
 concurrency:

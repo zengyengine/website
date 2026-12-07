@@ -3,6 +3,7 @@
 ```sh
 zengy add physics-jolt
 zengy add navigation
+zengy add navigation@0.1.0
 zengy add owner/repository@v1.0.0
 zengy add ./my-native-package
 ```
@@ -20,9 +21,17 @@ plugins = ["physics-jolt"]
 
 The command does not edit this list automatically. A project may also specify an explicit shared-library path. Installed but unselected libraries are not loaded by the candidate runtime.
 
-Static Zig modules and static scripting providers require a project with `build.zig.zon`. Adding the dependency does not automatically compose the runtime or register arbitrary module APIs. Follow the package's integration instructions. Run a project-owned composition with `zengy run --project-runtime` or its `zig build run` step (see [run](run.md)). Automatic project composition, dependency locking and unified removal remain unfinished.
+Static Zig modules and static scripting providers require a project with `build.zig.zon`. Adding the dependency does not automatically compose the runtime or register arbitrary module APIs. Follow the package's integration instructions. Run a project-owned composition with `zengy run --project-runtime` or its `zig build run` step (see [run](run.md)). Automatic project composition and unified removal remain unfinished.
 
 Install only trusted code. `--fork=/path/to/zengy` is a development override for compatible native plugin builds; official source references are selected by the registry, not `--ref`.
+
+## Versions and source locking
+
+The independent SDK candidate resolves compatible stable releases by default, or an exact version with `package@version`. The requested release may declare exact dependencies on other published packages. The entire request is checked for missing versions, cycles and module collisions before installation.
+
+After a successful official installation, the CLI records the chosen package version, commit, Zig hash and module in `zengy.lock.json`. Commit this file with the project. Subsequent official requests preserve existing pins rather than automatically upgrading packages. An incompatible request fails explicitly. This does not activate installed native plugins or register static modules.
+
+The initial lock implementation does not cover local or arbitrary Git packages, offline restoration, upgrades, removal or transactional rollback. Registry metadata still needs to be available for resolution. The candidate has not yet been released.
 
 ## See also
 
