@@ -1,13 +1,12 @@
 # Scripting
 
-Zengy is not tied to one scripting language. The current SDK contains a scripting host and embedded Python/Lua providers. Their exposed functions are smaller than the Zig SDK. A future generic project template does not choose a scripting language; a third-party package must explain how to create its source files, configure its runtime, and register its integration manually.
+Zengy is not tied to one scripting language. The current SDK contains a scripting host and an embedded Python provider. Its exposed functions are smaller than the Zig SDK. A future generic project template does not choose a scripting language; a third-party package must explain how to create its source files, configure its runtime, and register its integration manually.
 
-The current manifest runtime recognizes `.lua` and otherwise selects Python; this is an implementation limitation, not a general external-language selection system. No CLI language-selection option is intended. External providers can implement host contracts, but integration into the prebuilt runner is not automatic. Use their documented entrypoints or a custom Zig application.
+The current manifest runtime recognizes `.py` and rejects unsupported extensions; this is an implementation limitation, not a general external-language selection system. No CLI language-selection option is intended. External providers can implement host contracts, but integration into the prebuilt runner is not automatic. Use their documented entrypoints or a custom Zig application.
 
 ## See also
 
 - [Readme](python/README.md)
-- [Readme](lua/README.md)
 - [Scripting Runtimes](../../packages/creating/scripting-runtimes.md)
 
 ## Source reference

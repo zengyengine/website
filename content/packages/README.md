@@ -5,8 +5,6 @@ See the [public package catalog](../docs/packages/official/README.md) for availa
 | Public name | Source directory | Role |
 |---|---|---|
 | `physics-jolt` | `physics/jolt` | Optional native solver |
-| `physics-rapier` | `physics/rapier` | Optional native solver |
-| `scripting-lua` | `scripting/lua` | Embedded runtime |
 | `scripting-python` | `scripting/python` | Embedded runtime |
 | `ui-markup` | `ui/markup` | Optional UI frontend |
 | `remote` | `remote` | Development inspection |

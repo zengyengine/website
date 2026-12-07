@@ -37,7 +37,7 @@ On Windows, use `where.exe zengy` and `where.exe zig`; on Unix, use `command -v 
 
 ## 3. Additional requirements
 
-A matching desktop bundle should include its native runtime libraries. Host graphics/audio/window libraries and drivers may still be required on Linux. The package installer uses Zig and, for some sources, Git, curl and tar. Rapier additionally needs `cargo` and `rustc`. The embedded Python starter does not require CPython or pip. Do not install a separate graphics SDK merely to use a compatible binary bundle.
+A matching desktop bundle should include its native runtime libraries. Host graphics/audio/window libraries and drivers may still be required on Linux. The package installer uses Zig and, for some sources, Git, curl and tar. The embedded Python starter does not require CPython or pip. Do not install a separate graphics SDK merely to use a compatible binary bundle.
 
 ## 4. Create a project
 

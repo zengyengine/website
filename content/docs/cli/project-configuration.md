@@ -9,7 +9,7 @@ mode = "2d"
 entry_script = "scripts/main.py"
 plugins = []
 ```
-`title` defaults to `Zengy Game`; dimensions default to 1280 × 720 and must be positive. `mode` defaults to `2d`; `headless` has a dedicated runtime path, other values do not select a complete specialized game template. `entry_script` and `ui` default to an empty string. Set `ui` to a supported markup file if needed. `.lua` chooses the built-in Lua provider; other script extensions currently fall back to Python. `plugins` is an array of strings; see install for the dual install/runtime semantics. There is no language option in the intended CLI, and a community scripting package must document its own configuration.
+`title` defaults to `Zengy Game`; dimensions default to 1280 × 720 and must be positive. `mode` defaults to `2d`; `headless` has a dedicated runtime path, other values do not select a complete specialized game template. `entry_script` and `ui` default to an empty string. Set `ui` to a supported markup file if needed. `.py` chooses the Python provider; unsupported extensions are rejected. `plugins` is an array of strings; see install for the dual install/runtime semantics. There is no language option in the intended CLI, and a community scripting package must document its own configuration.
 
 ## See also
 

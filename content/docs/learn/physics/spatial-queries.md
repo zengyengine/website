@@ -9,7 +9,7 @@ if (try service.raycast(.{ .origin = .{ 0, 5, 0 }, .direction = .{ 0, -1, 0 }, .
     _ = hit.entity;
 }
 ```
-A null hit is different from `MissingPhysicsBackend` or `UnsupportedPhysicsCapability`. `raycastAll` and `overlapSphere` use caller buffers and report truncation; current Jolt/Rapier do not implement these callbacks. Shape cast descriptors exist but the public service/vtable has no shape cast operation. Use reference-backend scenes for the contract and do not advertise them as Jolt functionality.
+A null hit is different from `MissingPhysicsBackend` or `UnsupportedPhysicsCapability`. `raycastAll` and `overlapSphere` use caller buffers and report truncation; the Jolt backend wires multi-hit rays, shape casts and overlap callbacks. Inspect the selected provider's capabilities and handle unsupported operations.
 
 ## See also
 

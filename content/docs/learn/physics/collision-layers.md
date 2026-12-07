@@ -2,7 +2,7 @@
 
 Separate gameplay categories such as player and world.
 
-`CollisionLayers` stores a 32-bit membership mask and a filter mask; two descriptors interact when both masks accept the opposite membership. `QueryFilter.layers` restricts queries independently. Test actual provider behavior; the Jolt wrapper has raycast but does not promise every per-collider layer scenario, and Rapier exposes fewer features. Do not use render layers as a substitute for physics layers.
+`CollisionLayers` stores a 32-bit membership mask and a filter mask; two descriptors interact when both masks accept the opposite membership. `QueryFilter.layers` restricts queries independently. Test actual provider behavior; the Jolt wrapper has raycast but does not promise every per-collider layer scenario. Do not use render layers as a substitute for physics layers.
 
 ## See also
 

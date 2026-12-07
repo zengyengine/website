@@ -2,7 +2,7 @@
 
 > **Availability:** Integrated provider
 
-PocketPy 2.2.0 implements a Python subset and supplies `zengy` bridge functions and IDE stubs. No external CPython installation is required. The current runtime selects it for non-Lua entry scripts. It is not an installable official CLI package name. Use the Python learning path; arbitrary pip modules, complete ECS/physics access and CPython compatibility are not guaranteed.
+PocketPy 2.2.0 implements a Python subset and supplies `zengy` bridge functions and IDE stubs. No external CPython installation is required. The current runtime selects it for Python entry scripts. It is not an installable official CLI package name. Use the Python learning path; arbitrary pip modules, complete ECS/physics access and CPython compatibility are not guaranteed.
 
 ## See also
 

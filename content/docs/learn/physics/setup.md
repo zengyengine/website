@@ -2,7 +2,7 @@
 
 Install and verify a compatible solver before using physics.
 
-The SDK includes `zengy.physics`. Without an attached solver, it does not simulate rigid bodies. The CLI catalog recognizes `physics-jolt` and `physics-rapier`.
+The SDK includes `zengy.physics`. Without an attached solver, it does not simulate rigid bodies. The CLI catalog recognizes `physics-jolt`.
 
 ```sh
 zengy list-official

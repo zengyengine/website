@@ -2,7 +2,7 @@
 
 React to contacts without polling every entity pair.
 
-The core defines collision start/end, sensor entry/exit, contact force and sleep/wake event types. `CollisionEventsEnabled` can opt in where supported. `PhysicsService.tickEvents()` exposes non-destructive per-tick storage; consume it at the appropriate fixed-update stage. The bus also publishes named events such as `physics.collision_started` in the reference example. Official Jolt/Rapier currently do not advertise collision events; a contract test is not a production event source.
+The core defines collision start/end, sensor entry/exit, contact force and sleep/wake event types. `CollisionEventsEnabled` can opt in where supported. `PhysicsService.tickEvents()` exposes non-destructive per-tick storage; consume it at the appropriate fixed-update stage. The bus also publishes named events such as `physics.collision_started` in the reference example. The Jolt backend wires event draining and clearing; validate event delivery with the selected provider and configuration.
 
 ## See also
 

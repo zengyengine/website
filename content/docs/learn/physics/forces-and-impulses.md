@@ -7,7 +7,7 @@ Set `ExternalForce` (force, torque, optional persistent flag) or `ExternalImpuls
 ```zig
 try app.world.set(body, zengy.physics.ExternalImpulse, .{ .impulse = .{ 2, 4, 0 } });
 ```
-Jolt exposes force, impulse and velocity callbacks; Rapier exposes a narrower impulse path. Apply continuous forces per fixed step rather than per render frame, and avoid writing conflicting velocity/pose values in unrelated systems.
+Jolt exposes force, impulse and velocity callbacks. Apply continuous forces per fixed step rather than per render frame, and avoid writing conflicting velocity/pose values in unrelated systems.
 
 ## See also
 

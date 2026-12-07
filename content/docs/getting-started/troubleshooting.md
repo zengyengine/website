@@ -9,7 +9,7 @@
 | Cannot read `game.toml` | Run from the project root. |
 | Script import fails | Run through Zengy, not CPython; check supported APIs. |
 | Physics does nothing | Confirm an active compatible solver; core without backend is not a simulation. |
-| Native package build fails | Verify Git/curl/tar, Zig, source revision and SDK dependency; Rapier needs Rust. |
+| Native package build fails | Verify Git/curl/tar, Zig, source revision and SDK dependency. |
 | ABI mismatch | Do not mix native packages from a different engine revision. |
 | Desktop starter fails | Capture runtime logs; check driver/runtime and UI service initialization. |
 
