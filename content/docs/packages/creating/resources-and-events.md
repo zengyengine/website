@@ -11,6 +11,6 @@ Use typed resources and named or typed events. Register subscriptions with the c
 
 ## Source reference
 
-- [src/core/app.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/core/app.zig)
-- [src/core/events.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/core/events.zig)
-- [src/core/resources.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/core/resources.zig)
+- [src/core/app.zig](https://github.com/zengyengine/zengy/blob/main/src/core/app.zig)
+- [src/core/events.zig](https://github.com/zengyengine/zengy/blob/main/src/core/events.zig)
+- [src/core/resources.zig](https://github.com/zengyengine/zengy/blob/main/src/core/resources.zig)

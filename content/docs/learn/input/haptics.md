@@ -11,5 +11,5 @@ Use `zengy.platform.haptics` with an active hardware provider; SDL3 integration 
 
 ## Source reference
 
-- [src/platform/input/haptics/haptics.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/platform/input/haptics/haptics.zig)
-- [src/platform/backends/sdl3/input/input_sdl3.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/platform/backends/sdl3/input/input_sdl3.zig)
+- [src/platform/input/haptics/haptics.zig](https://github.com/zengyengine/zengy/blob/main/src/platform/input/haptics/haptics.zig)
+- [src/platform/backends/sdl3/input/input_sdl3.zig](https://github.com/zengyengine/zengy/blob/main/src/platform/backends/sdl3/input/input_sdl3.zig)

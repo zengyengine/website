@@ -11,5 +11,5 @@ Directional light supports cascade configuration (distance, overlap, count) and 
 
 ## Source reference
 
-- [src/renderer/render_3d/pbr.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/renderer/render_3d/pbr.zig)
-- [src/renderer/prism/passes/shadows.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/renderer/prism/passes/shadows.zig)
+- [src/renderer/render_3d/pbr.zig](https://github.com/zengyengine/zengy/blob/main/src/renderer/render_3d/pbr.zig)
+- [src/renderer/prism/passes/shadows.zig](https://github.com/zengyengine/zengy/blob/main/src/renderer/prism/passes/shadows.zig)

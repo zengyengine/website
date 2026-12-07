@@ -11,5 +11,5 @@ Runs the CLI's built-in deterministic UI scenario and prints JSON including scen
 
 ## Source reference
 
-- [tools/cli/main.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/tools/cli/main.zig)
-- [src/testing/test_driver.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/testing/test_driver.zig)
+- [tools/cli/main.zig](https://github.com/zengyengine/zengy/blob/main/tools/cli/main.zig)
+- [src/testing/test_driver.zig](https://github.com/zengyengine/zengy/blob/main/src/testing/test_driver.zig)

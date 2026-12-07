@@ -10,5 +10,5 @@ From a checkout run `zig build run-physics-scenes` and `zig build test-physics-s
 
 ## Source reference
 
-- [examples/physics/free_fall.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/examples/physics/free_fall.zig)
-- [examples/physics/visual.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/examples/physics/visual.zig)
+- [examples/physics/free_fall.zig](https://github.com/zengyengine/zengy/blob/main/examples/physics/free_fall.zig)
+- [examples/physics/visual.zig](https://github.com/zengyengine/zengy/blob/main/examples/physics/visual.zig)

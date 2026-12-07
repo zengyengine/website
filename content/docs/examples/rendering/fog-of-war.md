@@ -10,5 +10,5 @@ Inspect the WGSL overlay package in `examples/plugins/fog-of-war`. Run `zig buil
 
 ## Source reference
 
-- [examples/plugins/fog-of-war/plugin.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/examples/plugins/fog-of-war/plugin.zig)
-- [examples/plugins/fog-of-war/gpu_test.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/examples/plugins/fog-of-war/gpu_test.zig)
+- [examples/plugins/fog-of-war/plugin.zig](https://github.com/zengyengine/zengy/blob/main/examples/plugins/fog-of-war/plugin.zig)
+- [examples/plugins/fog-of-war/gpu_test.zig](https://github.com/zengyengine/zengy/blob/main/examples/plugins/fog-of-war/gpu_test.zig)

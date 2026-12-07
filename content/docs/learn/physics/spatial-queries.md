@@ -18,6 +18,6 @@ A null hit is different from `MissingPhysicsBackend` or `UnsupportedPhysicsCapab
 
 ## Source reference
 
-- [src/physics/queries/queries.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/physics/queries/queries.zig)
-- [src/physics/world/physics_world.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/physics/world/physics_world.zig)
-- [examples/physics/spatial_queries.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/examples/physics/spatial_queries.zig)
+- [src/physics/queries/queries.zig](https://github.com/zengyengine/zengy/blob/main/src/physics/queries/queries.zig)
+- [src/physics/world/physics_world.zig](https://github.com/zengyengine/zengy/blob/main/src/physics/world/physics_world.zig)
+- [examples/physics/spatial_queries.zig](https://github.com/zengyengine/zengy/blob/main/examples/physics/spatial_queries.zig)

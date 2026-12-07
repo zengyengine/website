@@ -11,4 +11,4 @@ Implement an `ImporterDescriptor` with the format extension, priority and import
 
 ## Source reference
 
-- [src/assets/assets.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/assets/assets.zig)
+- [src/assets/assets.zig](https://github.com/zengyengine/zengy/blob/main/src/assets/assets.zig)

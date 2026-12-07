@@ -17,5 +17,5 @@ plugins = []
 
 ## Source reference
 
-- [src/serialization/toml/toml_format.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/serialization/toml/toml_format.zig)
-- [apps/runtime/src/runtime_shared.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/apps/runtime/src/runtime_shared.zig)
+- [src/serialization/toml/toml_format.zig](https://github.com/zengyengine/zengy/blob/main/src/serialization/toml/toml_format.zig)
+- [apps/runtime/src/runtime_shared.zig](https://github.com/zengyengine/zengy/blob/main/apps/runtime/src/runtime_shared.zig)

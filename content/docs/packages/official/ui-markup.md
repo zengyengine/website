@@ -10,4 +10,4 @@ The optional frontend translates a small HTML-like markup vocabulary to UiTree. 
 
 ## Source reference
 
-- [packages/ui/markup/src/ui_markup.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/packages/ui/markup/src/ui_markup.zig)
+- [packages/ui/markup/src/ui_markup.zig](https://github.com/zengyengine/ui-markup/blob/main/src/ui_markup.zig)

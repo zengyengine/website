@@ -15,6 +15,6 @@ On a Linux CI runner, use a suitable SDL3 prefix and a software Vulkan driver or
 
 ## Source reference
 
-- [build/examples.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/build/examples.zig)
-- [.github/workflows/ci.yml](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/.github/workflows/ci.yml)
-- [src/renderer/gpu/wgpu/tests/all_gpu_tests.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/renderer/gpu/wgpu/tests/all_gpu_tests.zig)
+- [build/examples.zig](https://github.com/zengyengine/zengy/blob/main/build/examples.zig)
+- [.github/workflows/ci.yml](https://github.com/zengyengine/zengy/blob/main/.github/workflows/ci.yml)
+- [src/renderer/gpu/wgpu/tests/all_gpu_tests.zig](https://github.com/zengyengine/zengy/blob/main/src/renderer/gpu/wgpu/tests/all_gpu_tests.zig)

@@ -13,4 +13,4 @@
 
 ## Source reference
 
-- [src/renderer/camera/camera.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/renderer/camera/camera.zig)
+- [src/renderer/camera/camera.zig](https://github.com/zengyengine/zengy/blob/main/src/renderer/camera/camera.zig)

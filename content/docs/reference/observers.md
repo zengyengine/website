@@ -11,4 +11,4 @@ Typed observers register, trigger and unsubscribe; observer contexts allow safe 
 
 ## Source reference
 
-- [src/core/observers.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/core/observers.zig)
+- [src/core/observers.zig](https://github.com/zengyengine/zengy/blob/main/src/core/observers.zig)

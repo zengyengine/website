@@ -8,4 +8,4 @@ Create a focused branch, run relevant checks and explain the issue, change and t
 
 ## Source reference
 
-- [.github/workflows/ci.yml](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/.github/workflows/ci.yml)
+- [.github/workflows/ci.yml](https://github.com/zengyengine/zengy/blob/main/.github/workflows/ci.yml)

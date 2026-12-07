@@ -11,6 +11,6 @@ JSON/TOML services parse supported data formats; `TomlService.parseGameManifest`
 
 ## Source reference
 
-- [src/serialization/toml/toml_format.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/serialization/toml/toml_format.zig)
-- [src/serialization/json/json_format.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/serialization/json/json_format.zig)
-- [src/core/reflection.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/core/reflection.zig)
+- [src/serialization/toml/toml_format.zig](https://github.com/zengyengine/zengy/blob/main/src/serialization/toml/toml_format.zig)
+- [src/serialization/json/json_format.zig](https://github.com/zengyengine/zengy/blob/main/src/serialization/json/json_format.zig)
+- [src/core/reflection.zig](https://github.com/zengyengine/zengy/blob/main/src/core/reflection.zig)

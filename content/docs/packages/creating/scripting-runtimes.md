@@ -11,5 +11,5 @@ Use `ScriptingHost.registerRuntime` with a `RuntimeDescriptor` and `RuntimeProvi
 
 ## Source reference
 
-- [src/scripting/scripting_host.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/scripting/scripting_host.zig)
-- [apps/runtime/src/runtime_shared.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/apps/runtime/src/runtime_shared.zig)
+- [src/scripting/scripting_host.zig](https://github.com/zengyengine/zengy/blob/main/src/scripting/scripting_host.zig)
+- [apps/runtime/src/runtime_shared.zig](https://github.com/zengyengine/zengy/blob/main/apps/runtime/src/runtime_shared.zig)

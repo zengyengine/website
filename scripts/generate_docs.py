@@ -11,8 +11,24 @@ from pygments.util import ClassNotFound
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / 'content'
-BASE = 'https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/'
+BASE = 'https://github.com/zengyengine/zengy/blob/main/'
 files = {p.relative_to(SOURCE).as_posix(): p for p in SOURCE.rglob('*.md')}
+
+PACKAGE_OWNERS = {
+    'packages/character/': 'character',
+    'packages/navigation/': 'navigation',
+    'packages/physics/jolt/': 'physics-jolt',
+    'packages/scripting/python/': 'scripting-python',
+    'packages/ui/markup/': 'ui-markup',
+    'packages/remote/': 'remote',
+}
+
+def source_url(target):
+    for prefix, owner in PACKAGE_OWNERS.items():
+        if target.startswith(prefix):
+            return f'https://github.com/zengyengine/{owner}/blob/main/' + quote(target[len(prefix):], safe='/')
+    return BASE + quote(target, safe='/')
+
 
 def route(path):
     prefix = '/learn/' if path.startswith('docs/') else '/learn/source/'
@@ -57,7 +73,7 @@ for path, file in sorted(files.items()):
             a['href'] = routes[target] + ('#'+u.fragment if u.fragment else '')
             link_order[path].append(target)
         else:
-            a['href'] = BASE + quote(target, safe='/') + ('#'+u.fragment if u.fragment else '')
+            a['href'] = source_url(target) + ('#'+u.fragment if u.fragment else '')
             fallback.append({'from':path,'target':target})
     for table in soup.find_all('table'):
         wrapper = soup.new_tag('div', attrs={'class':'table-scroll'}); table.wrap(wrapper)
@@ -83,10 +99,6 @@ def build_tree(prefix, route_prefix):
     return nodes
 
 nav = build_tree('docs/','/learn')
-extra = build_tree('','/learn/source')
-extra = [n for n in extra if n.get('route') != '/learn' and n.get('title') != 'Zengy documentation']
-# The root tree's docs directory has a /learn route; exclude it from the appendix.
-nav.append({'title':'Source documentation','route':'/learn/source','children':extra})
 flat = ['/learn']
 def visit(nodes):
     for n in nodes:
@@ -107,4 +119,4 @@ write(ROOT/'generated/pages.json', {k:{a:b for a,b in v.items() if a!='text'} fo
 write(ROOT/'generated/navigation.json', {'tree':nav,'order':flat})
 write(ROOT/'public/search-index.json', [{k:p[k] for k in ('title','route','path','text')} for p in pages.values()])
 write(ROOT/'generated/report.json', {'pages':len(pages),'manualPages':sum(p.startswith('docs/') for p in files),'fallbackLinks':fallback})
-print(f'Generated {len(pages)} pages; {len(fallback)} links point to pinned source files outside the archive.')
+print(f'Generated {len(pages)} pages; {len(fallback)} links point to source files in their owning repositories.')

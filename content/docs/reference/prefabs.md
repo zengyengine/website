@@ -39,5 +39,5 @@ For shutdown, call `beginShutdown`, continue `update`, and cancel or acknowledge
 
 ## Source reference
 
-- [src/scene/prefab/prefab.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/scene/prefab/prefab.zig)
-- [src/scene/prefab/streaming.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/scene/prefab/streaming.zig)
+- [src/scene/prefab/prefab.zig](https://github.com/zengyengine/zengy/blob/main/src/scene/prefab/prefab.zig)
+- [src/scene/prefab/streaming.zig](https://github.com/zengyengine/zengy/blob/main/src/scene/prefab/streaming.zig)

@@ -11,5 +11,5 @@ Services expose capability name, major version, provider ID, owner ID and pointe
 
 ## Source reference
 
-- [src/core/service_registry.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/core/service_registry.zig)
-- [src/core/module_registry.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/core/module_registry.zig)
+- [src/core/service_registry.zig](https://github.com/zengyengine/zengy/blob/main/src/core/service_registry.zig)
+- [src/core/module_registry.zig](https://github.com/zengyengine/zengy/blob/main/src/core/module_registry.zig)

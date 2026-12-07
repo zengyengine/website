@@ -3,7 +3,7 @@
 Clone only when contributing or working against an unreleased SDK:
 
 ```sh
-git clone https://github.com/fhorray/zengy.git
+git clone https://github.com/zengyengine/zengy.git
 cd zengy
 git checkout feat/physics
 zig version
@@ -24,6 +24,6 @@ Windows x64 SDL3 is provisioned by the build as appropriate; on Linux/macOS inst
 
 ## Source reference
 
-- [build.zig.zon](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/build.zig.zon)
-- [build/modules.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/build/modules.zig)
-- [.github/workflows/release.yml](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/.github/workflows/release.yml)
+- [build.zig.zon](https://github.com/zengyengine/zengy/blob/main/build.zig.zon)
+- [build/modules.zig](https://github.com/zengyengine/zengy/blob/main/build/modules.zig)
+- [.github/workflows/release.yml](https://github.com/zengyengine/zengy/blob/main/.github/workflows/release.yml)

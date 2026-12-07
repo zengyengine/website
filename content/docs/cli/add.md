@@ -1,22 +1,20 @@
 # zengy add
 
-```sh
+\`\`\`sh
 zengy add physics-jolt
+zengy add navigation
 zengy add owner/repository@v1.0.0
 zengy add ./my-native-package
-```
-The last two are syntax examples, not real package recommendations. The official native solver is `physics-jolt`. GitHub URLs, owner/repository with optional tag and relative local paths are accepted. The installer downloads or clones source, builds native code when required, and copies shared libraries to `.zengy/plugins/`. It requires a compatible SDK dependency, Zig and source-specific tools. Only install code you trust.
+\`\`\`
 
-For development against a matching checkout, `zengy add --fork=/path/to/zengy physics-jolt` is an available option (as is `ZENGY_FORK`). `--ref=<branch>`/`ZENGY_REF` selects official source ref for `add`; default is main, not automatically the CLI release. Official solver manifests currently refer to `../../..` for the SDK; a plain game directory does not automatically contain that SDK. Do not assume the no-fork installation works on a clean machine. A cached Git clone can also reuse the wrong revision; verify the checked-out commit.
+Official package identities are part of the SDK. Optional standalone packages resolve a compatible published version through the [official registry](https://github.com/zengyengine/registry). Registry metadata identifies an immutable source commit, Zig package hash, SDK version and native ABI when applicable. A missing compatible release is an explicit error, not a fallback to a moving branch. The bundled Character, Python, UI Markup and Remote integrations are already present in the composed SDK.
 
-The command does not persist the package spec to `game.toml`, does not wire arbitrary static Zig modules, and does not provide a registry search or a lockfile. Static Zig extensions use the author commands for now.
+Native plugins are compiled into shared libraries under `.zengy/plugins/`. Navigation is a Zig module and needs a Zig project. Its source dependency is added to the project's manifest; import and module registration remain explicit. Only install trusted source code. For local SDK development, `--fork=/path/to/zengy` overrides the package's SDK checkout. Official package versions no longer use `--ref`.
+
+The command does not edit the plugin list in `game.toml` or automatically register arbitrary Zig modules.
 
 ## See also
 
-- [Readme](README.md)
-
-## Source reference
-
-- [tools/cli/main.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/tools/cli/main.zig)
-- [tools/cli/install.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/tools/cli/install.zig)
-- [packages/physics/jolt/build.zig.zon](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/packages/physics/jolt/build.zig.zon)
+- [CLI](README.md)
+- [Official packages](../packages/official/README.md)
+- [Installer source](https://github.com/zengyengine/zengy/blob/main/tools/cli/install.zig)

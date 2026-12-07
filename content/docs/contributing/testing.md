@@ -17,5 +17,5 @@ Choose relevant focused test targets and add regression tests for bugs. Run real
 
 ## Source reference
 
-- [build/tests.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/build/tests.zig)
-- [.github/workflows/ci.yml](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/.github/workflows/ci.yml)
+- [build/tests.zig](https://github.com/zengyengine/zengy/blob/main/build/tests.zig)
+- [.github/workflows/ci.yml](https://github.com/zengyengine/zengy/blob/main/.github/workflows/ci.yml)

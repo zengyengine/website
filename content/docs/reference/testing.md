@@ -11,6 +11,6 @@
 
 ## Source reference
 
-- [src/testing/testing_sdk.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/testing/testing_sdk.zig)
-- [src/testing/test_driver.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/testing/test_driver.zig)
-- [src/testing/render_regression.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/testing/render_regression.zig)
+- [src/testing/testing_sdk.zig](https://github.com/zengyengine/zengy/blob/main/src/testing/testing_sdk.zig)
+- [src/testing/test_driver.zig](https://github.com/zengyengine/zengy/blob/main/src/testing/test_driver.zig)
+- [src/testing/render_regression.zig](https://github.com/zengyengine/zengy/blob/main/src/testing/render_regression.zig)

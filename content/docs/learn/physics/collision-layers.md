@@ -11,6 +11,6 @@ Separate gameplay categories such as player and world.
 
 ## Source reference
 
-- [src/physics/components.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/physics/components.zig)
-- [src/physics/queries/queries.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/physics/queries/queries.zig)
-- [packages/physics/jolt/src/jolt_c_api.cpp](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/packages/physics/jolt/src/jolt_c_api.cpp)
+- [src/physics/components.zig](https://github.com/zengyengine/zengy/blob/main/src/physics/components.zig)
+- [src/physics/queries/queries.zig](https://github.com/zengyengine/zengy/blob/main/src/physics/queries/queries.zig)
+- [packages/physics/jolt/src/jolt_c_api.cpp](https://github.com/zengyengine/physics-jolt/blob/main/src/jolt_c_api.cpp)

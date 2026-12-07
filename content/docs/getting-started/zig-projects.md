@@ -32,7 +32,7 @@ Use your project's build/run targets. The desktop profile requires the dependenc
 
 ## Source reference
 
-- [src/zengy.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/zengy.zig)
-- [src/zengy_headless.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/zengy_headless.zig)
-- [build/modules.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/build/modules.zig)
-- [build.zig.zon](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/build.zig.zon)
+- [src/zengy.zig](https://github.com/zengyengine/zengy/blob/main/src/zengy.zig)
+- [src/zengy_headless.zig](https://github.com/zengyengine/zengy/blob/main/src/zengy_headless.zig)
+- [build/modules.zig](https://github.com/zengyengine/zengy/blob/main/build/modules.zig)
+- [build.zig.zon](https://github.com/zengyengine/zengy/blob/main/build.zig.zon)

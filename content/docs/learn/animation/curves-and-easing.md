@@ -16,4 +16,4 @@ Use cubic Bezier or Catmull-Rom sampling for more complex paths. Curves are CPU 
 
 ## Source reference
 
-- [src/core/curves.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/core/curves.zig)
+- [src/core/curves.zig](https://github.com/zengyengine/zengy/blob/main/src/core/curves.zig)

@@ -21,5 +21,5 @@ This table describes callbacks wired in the current provider vtable; verify actu
 
 ## Source reference
 
-- [packages/physics/jolt/src/physics_jolt.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/packages/physics/jolt/src/physics_jolt.zig)
-- [src/physics/capabilities.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/physics/capabilities.zig)
+- [packages/physics/jolt/src/physics_jolt.zig](https://github.com/zengyengine/physics-jolt/blob/main/src/physics_jolt.zig)
+- [src/physics/capabilities.zig](https://github.com/zengyengine/zengy/blob/main/src/physics/capabilities.zig)

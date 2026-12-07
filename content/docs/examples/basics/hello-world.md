@@ -10,5 +10,5 @@ Run `zengy new hello-game`, enter the directory and run `zengy run --headless --
 
 ## Source reference
 
-- [tools/cli/project.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/tools/cli/project.zig)
-- [examples/visual-hello/main.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/examples/visual-hello/main.zig)
+- [tools/cli/project.zig](https://github.com/zengyengine/zengy/blob/main/tools/cli/project.zig)
+- [examples/visual-hello/main.zig](https://github.com/zengyengine/zengy/blob/main/examples/visual-hello/main.zig)

@@ -10,4 +10,4 @@ Run `zig build run-occlusion-fade` and `zig build test-occlusion-fade`. The exam
 
 ## Source reference
 
-- [examples/plugins/occlusion-fade/main.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/examples/plugins/occlusion-fade/main.zig)
+- [examples/plugins/occlusion-fade/main.zig](https://github.com/zengyengine/zengy/blob/main/examples/plugins/occlusion-fade/main.zig)

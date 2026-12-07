@@ -11,5 +11,5 @@ Register versioned component schemas with stable namespace/type names and field 
 
 ## Source reference
 
-- [src/core/reflection.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/core/reflection.zig)
-- [src/core/app.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/core/app.zig)
+- [src/core/reflection.zig](https://github.com/zengyengine/zengy/blob/main/src/core/reflection.zig)
+- [src/core/app.zig](https://github.com/zengyengine/zengy/blob/main/src/core/app.zig)

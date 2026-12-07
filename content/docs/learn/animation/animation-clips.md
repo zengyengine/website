@@ -11,4 +11,4 @@ Define a timed channel of keyframes.
 
 ## Source reference
 
-- [src/core/animation.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/core/animation.zig)
+- [src/core/animation.zig](https://github.com/zengyengine/zengy/blob/main/src/core/animation.zig)

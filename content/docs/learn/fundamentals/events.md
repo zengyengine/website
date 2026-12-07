@@ -11,6 +11,6 @@ Use `EventBus` for named queued events (`EventEnvelope`), and `ObserverRegistry`
 
 ## Source reference
 
-- [src/core/events.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/core/events.zig)
-- [src/core/commands.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/core/commands.zig)
-- [src/core/observers.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/core/observers.zig)
+- [src/core/events.zig](https://github.com/zengyengine/zengy/blob/main/src/core/events.zig)
+- [src/core/commands.zig](https://github.com/zengyengine/zengy/blob/main/src/core/commands.zig)
+- [src/core/observers.zig](https://github.com/zengyengine/zengy/blob/main/src/core/observers.zig)

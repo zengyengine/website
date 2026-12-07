@@ -8,6 +8,6 @@ Verify engine/SDK version, Zig toolchain, target OS and architecture, and native
 
 ## Source reference
 
-- [src/core/abi.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/core/abi.zig)
-- [src/physics/backend/cabi.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/physics/backend/cabi.zig)
-- [tools/cli/plugin_manifest.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/tools/cli/plugin_manifest.zig)
+- [src/core/abi.zig](https://github.com/zengyengine/zengy/blob/main/src/core/abi.zig)
+- [src/physics/backend/cabi.zig](https://github.com/zengyengine/zengy/blob/main/src/physics/backend/cabi.zig)
+- [tools/cli/plugin_manifest.zig](https://github.com/zengyengine/zengy/blob/main/tools/cli/plugin_manifest.zig)

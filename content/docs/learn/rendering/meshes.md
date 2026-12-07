@@ -11,5 +11,5 @@ The `render_3d.gltf` module includes a glTF loader and primitive mesh helpers. U
 
 ## Source reference
 
-- [src/renderer/render_3d/gltf.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/renderer/render_3d/gltf.zig)
-- [src/renderer/render_3d/gpu/gpu_3d.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/renderer/render_3d/gpu/gpu_3d.zig)
+- [src/renderer/render_3d/gltf.zig](https://github.com/zengyengine/zengy/blob/main/src/renderer/render_3d/gltf.zig)
+- [src/renderer/render_3d/gpu/gpu_3d.zig](https://github.com/zengyengine/zengy/blob/main/src/renderer/render_3d/gpu/gpu_3d.zig)

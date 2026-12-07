@@ -19,6 +19,6 @@ Run `zig build run-renderer-scale -Dzengy-profile=desktop` for a deterministic 1
 
 ## Source reference
 
-- [src/zengy.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/zengy.zig)
-- [src/renderer/render_3d/pbr.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/renderer/render_3d/pbr.zig)
-- [src/renderer/prism/prism.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/renderer/prism/prism.zig)
+- [src/zengy.zig](https://github.com/zengyengine/zengy/blob/main/src/zengy.zig)
+- [src/renderer/render_3d/pbr.zig](https://github.com/zengyengine/zengy/blob/main/src/renderer/render_3d/pbr.zig)
+- [src/renderer/prism/prism.zig](https://github.com/zengyengine/zengy/blob/main/src/renderer/prism/prism.zig)

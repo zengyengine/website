@@ -16,5 +16,5 @@ Jolt exposes force, impulse and velocity callbacks. Apply continuous forces per 
 
 ## Source reference
 
-- [src/physics/components.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/physics/components.zig)
-- [src/physics/world/physics_world.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/physics/world/physics_world.zig)
+- [src/physics/components.zig](https://github.com/zengyengine/zengy/blob/main/src/physics/components.zig)
+- [src/physics/world/physics_world.zig](https://github.com/zengyengine/zengy/blob/main/src/physics/world/physics_world.zig)

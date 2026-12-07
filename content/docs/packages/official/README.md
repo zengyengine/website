@@ -1,6 +1,6 @@
 # Official packages
 
-Official source integrations. Availability distinguishes installable solver packages from bundled SDK functionality.
+Official integrations are maintained in separate repositories. The [registry](https://github.com/zengyengine/registry) records source snapshots and compatible published releases; the engine composes bundled integrations from immutable source snapshots.
 
 ## Contents
 

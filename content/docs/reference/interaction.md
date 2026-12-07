@@ -15,5 +15,5 @@ The visual camera example demonstrates a follow rig, a farm scene with crop, doo
 
 ## Source reference
 
-- [src/interaction/picking/picking.zig](https://github.com/fhorray/zengy/blob/main/src/interaction/picking/picking.zig)
-- [src/renderer/camera/camera.zig](https://github.com/fhorray/zengy/blob/main/src/renderer/camera/camera.zig)
+- [src/interaction/picking/picking.zig](https://github.com/zengyengine/zengy/blob/main/src/interaction/picking/picking.zig)
+- [src/renderer/camera/camera.zig](https://github.com/zengyengine/zengy/blob/main/src/renderer/camera/camera.zig)

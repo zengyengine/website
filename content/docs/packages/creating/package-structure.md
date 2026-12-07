@@ -11,5 +11,5 @@ A typical package has `build.zig`, `build.zig.zon`, `src/root.zig` (or the modul
 
 ## Source reference
 
-- [tools/cli/plugin_manifest.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/tools/cli/plugin_manifest.zig)
-- [tools/cli/pkg_manifest.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/tools/cli/pkg_manifest.zig)
+- [tools/cli/plugin_manifest.zig](https://github.com/zengyengine/zengy/blob/main/tools/cli/plugin_manifest.zig)
+- [tools/cli/pkg_manifest.zig](https://github.com/zengyengine/zengy/blob/main/tools/cli/pkg_manifest.zig)

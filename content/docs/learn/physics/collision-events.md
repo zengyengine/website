@@ -11,6 +11,6 @@ The core defines collision start/end, sensor entry/exit, contact force and sleep
 
 ## Source reference
 
-- [src/physics/collision/events.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/physics/collision/events.zig)
-- [src/physics/systems/sync.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/physics/systems/sync.zig)
-- [examples/physics/free_fall.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/examples/physics/free_fall.zig)
+- [src/physics/collision/events.zig](https://github.com/zengyengine/zengy/blob/main/src/physics/collision/events.zig)
+- [src/physics/systems/sync.zig](https://github.com/zengyengine/zengy/blob/main/src/physics/systems/sync.zig)
+- [examples/physics/free_fall.zig](https://github.com/zengyengine/zengy/blob/main/examples/physics/free_fall.zig)

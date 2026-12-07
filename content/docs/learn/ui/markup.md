@@ -21,5 +21,5 @@ The frontend parses a small HTML-like subset into UiTree. Supported basic attrib
 
 ## Source reference
 
-- [packages/ui/markup/src/ui_markup.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/packages/ui/markup/src/ui_markup.zig)
-- [apps/runtime/src/main.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/apps/runtime/src/main.zig)
+- [packages/ui/markup/src/ui_markup.zig](https://github.com/zengyengine/ui-markup/blob/main/src/ui_markup.zig)
+- [apps/runtime/src/main.zig](https://github.com/zengyengine/zengy/blob/main/apps/runtime/src/main.zig)

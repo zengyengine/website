@@ -11,6 +11,6 @@ Use `zengy plugin test <directory>` or the package's Zig test target. Test norma
 
 ## Source reference
 
-- [tools/cli/plugin_commands.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/tools/cli/plugin_commands.zig)
-- [src/core/tests/scheduler_plugin_tests.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/core/tests/scheduler_plugin_tests.zig)
-- [examples/plugins/fog-of-war/gpu_test.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/examples/plugins/fog-of-war/gpu_test.zig)
+- [tools/cli/plugin_commands.zig](https://github.com/zengyengine/zengy/blob/main/tools/cli/plugin_commands.zig)
+- [src/core/tests/scheduler_plugin_tests.zig](https://github.com/zengyengine/zengy/blob/main/src/core/tests/scheduler_plugin_tests.zig)
+- [examples/plugins/fog-of-war/gpu_test.zig](https://github.com/zengyengine/zengy/blob/main/examples/plugins/fog-of-war/gpu_test.zig)

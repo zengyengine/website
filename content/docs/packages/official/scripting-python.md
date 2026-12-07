@@ -11,4 +11,4 @@ PocketPy 2.2.0 implements a Python subset and supplies `zengy` bridge functions 
 
 ## Source reference
 
-- [packages/scripting/python/src/scripting_python.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/packages/scripting/python/src/scripting_python.zig)
+- [packages/scripting/python/src/scripting_python.zig](https://github.com/zengyengine/scripting-python/blob/main/src/scripting_python.zig)
