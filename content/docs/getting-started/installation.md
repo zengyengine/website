@@ -26,7 +26,7 @@ zig version
 
 Open [Zengy releases](https://github.com/zengyengine/zengy/releases). Choose a release that matches this documentation and your platform. The inspected release workflow targets Windows x64 ZIP, Linux x64 TAR.GZ and macOS arm64 TAR.GZ; those are build targets, not proof that a matching release is currently published. The most recent observed published release was v0.1.8 with `zigeng`-named archives; it predates this revision. If no compatible bundle exists, use the contributor source-build guide or wait for the maintainers to publish one.
 
-Extract the **whole** archive, keeping `zengy`, `zengy-runtime` and SDL3/wgpu runtime libraries together. Do not copy only the CLI binary. Add the extracted directory to PATH. On Windows the binaries have `.exe` extensions; on Unix ensure the executables have execute permission. For example:
+Extract the **whole** archive, keeping `zengy`, `zengy-runtime`, SDL3/wgpu runtime libraries and the `sdk/` development-library directory together. Do not copy only the CLI binary. Add the extracted directory to PATH. On Windows the binaries have `.exe` extensions; on Unix ensure the executables have execute permission. For example:
 
 ```sh
 export PATH="$HOME/tools/zengy:$PATH"
@@ -47,7 +47,7 @@ cd my-game
 zengy run
 ```
 
-The intended CLI name is `zeng`, but it is not built under that name in this checkout. Use the actual executable supplied by your matching release.
+The executable is named `zengy`. `zeng` is a headless template name, not a CLI alias. Choose `zengy new my-game -T edge` for the desktop template.
 
 ## See also
 
