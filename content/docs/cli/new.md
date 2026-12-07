@@ -2,13 +2,15 @@
 
 ```sh
 zengy new my-game
+zengy new my-game -T zeng
+zengy new my-game --template edge
 ```
 
-The independent SDK candidate scaffolds a minimal `game.toml` without installing optional packages or a scripting language. Its default mode is headless. Select the providers your project needs explicitly.
+The managed-project candidate creates a Zig project, a game manifest, a managed profile marker and generated runtime composition. No optional package or scripting language is installed implicitly. The initial Zeng preset selects headless; Edge selects desktop. These preset contents are provisional, not a final template distribution contract.
 
-This candidate does not yet generate a complete Zig build project or automatically compose static providers. Use a separate Zig project for static modules until the project-generation workflow is complete. The planned template interface uses only `-T` or `--template`; it does not introduce a language-selection option.
+During SDK development, configure `ZENGY_SDK_SOURCE` with a local SDK checkout or immutable SDK archive. The release CLI is intended to provide a pinned SDK source automatically. The target directory must not already exist.
 
-Use a new directory to avoid overwriting an existing manifest.
+Commit `build.zig`, `build.zig.zon`, `game.toml`, `.zengy-project` and the lockfile when present. Do not commit the generated `.zengy/` cache. Use `zengy install` to restore dependencies after checkout.
 
 ## See also
 

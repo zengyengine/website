@@ -8,7 +8,8 @@ The official CLI name is `zengy`. The independent SDK candidate described here i
 - [run](run.md) — Launch the runtime
 - [compose](compose.md) — Generate an explicit project-owned composition (candidate)
 - [add](add.md) — Install a package
-- [install](install.md) — Install manifest entries
+- [install](install.md) — Restore locked sources and install manifest entries
+- [Package lifecycle](package-lifecycle.md) — Remove and update managed official packages
 - [packages and list-official](packages.md) — Inspect modules and catalog
 - [doctor](doctor.md) — Inspect core setup
 - [typings](typings.md) — Legacy Python tooling; provider-owned replacement pending

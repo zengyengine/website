@@ -5,11 +5,11 @@ zengy run
 zengy run --headless --ticks 120
 zengy run --headless --ticks 120 --parallel
 ```
-Launches `zengy-runtime` next to the CLI, falling back to PATH. Arguments are forwarded. The runtime reads `game.toml` in the current directory. `--headless` disables the desktop loop, `--ticks` bounds headless ticks (default 60), `--parallel` enables parallel scheduling. `mode = "headless"` also requests the headless path. A nonzero child exit is reported as a runtime failure. This is not a launcher for arbitrary Zig source files.
+For a managed project, regenerates the composition from the official lockfile, builds its selected headless or desktop runtime and launches the installed artifact. For an unmanaged project, launches `zengy-runtime` next to the CLI, falling back to PATH. Arguments are forwarded. The runtime reads `game.toml` in the current directory. `--headless` disables the desktop loop, `--ticks` bounds headless ticks (default 60), `--parallel` enables parallel scheduling. `mode = "headless"` also requests the headless path. A nonzero child exit is reported as a runtime failure. This is not a launcher for arbitrary Zig source files.
 
 ## Run a project-owned runtime
 
-The independent SDK candidate also supports the following explicit opt-in for an existing Zig project:
+For an unmanaged Zig project, the independent SDK candidate also supports an explicit opt-in:
 
 ```sh
 zengy run --project-runtime --ticks 120
