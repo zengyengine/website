@@ -5,7 +5,8 @@ Clone only when contributing or working against an unreleased SDK:
 ```sh
 git clone https://github.com/zengyengine/zengy.git
 cd zengy
-git checkout feat/physics
+git checkout main
+git checkout -b feat/my-contribution
 zig version
 zig build test --summary all
 ```

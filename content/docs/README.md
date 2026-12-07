@@ -13,11 +13,11 @@ Choose the path that fits your goal. You do not need to compile the engine repos
 
 ## Version and availability
 
-Source baseline: `1ca549efea4f577a7674b0d8fa34eb70ef8459d5`, branch `feat/physics`, manifest version 0.3.0. Documentation is source-reviewed, not execution-certified. The minimum Zig version declared by this checkout is 0.17.1. A released binary and installed native package must target compatible SDK/ABI revisions.
+Source baseline: Zengy SDK 0.3.0 and the consolidated managed-project implementation. Managed package composition, community/local sources and candidate distributions have passed integration tests; consult Releases for actual published bundles. The minimum Zig version declared by this checkout is 0.17.1. A released binary and installed native package must target compatible SDK/ABI revisions.
 
 - **Current:** present in the inspected source.
 - **Provider-dependent:** a contract exists, but the chosen provider determines availability.
 - **Partial:** a subset or demonstration exists; do not infer production completeness.
-- **Proposed:** not available in this checkout. In particular `zeng`, `-t`/`--template`, and unified package operations are the intended future UX. The existing binary is `zengy`.
+- **Proposed:** not available in this checkout. The executable is `zengy`; `-T`/`--template` selects `zeng` (headless) or `edge` (desktop). Export and a general-purpose editor are not yet CLI features.
 
 Use the Zig SDK for full engine access. Script pages document their specific supported APIs, not a promise of parity. This manual is for users and contributors; historical ADRs, internal plans and audits are not part of the public documentation tree.

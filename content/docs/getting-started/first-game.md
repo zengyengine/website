@@ -1,50 +1,53 @@
 # Your first game
 
-In a terminal, create a new project in a directory that does not already exist.
+Create a managed desktop project using a matching Zengy distribution:
 
 ```sh
-zengy new my-game
+zengy new my-game -T edge
 cd my-game
 zengy run
 ```
 
-The generated project uses an embedded Python starter. A blue rectangle can be moved with WASD or the arrow keys in the intended desktop runtime. The source currently requests UI conditionally but also resolves a UI service; if startup fails, report the exact error and use the troubleshooting guide rather than assuming the package is missing.
+The project starts without a scripting provider or game logic. The default template (`-T zeng`) is headless. The CLI generates and maintains the runtime composition.
 
-Replace `scripts/main.py` with this minimal version to learn how the update loop works:
+Once the corresponding package release is available in the public registry, select Python explicitly:
 
-```python
-import zengy
-from zengy import Key
-
-x = 600.0
-y = 320.0
-
-def start():
-    zengy.log("Game started")
-
-def update(dt):
-    global x, y
-    speed = 300.0 * float(dt)
-    if zengy.input.is_key_down(Key.A):
-        x -= speed
-    if zengy.input.is_key_down(Key.D):
-        x += speed
-    if zengy.input.is_key_down(Key.W):
-        y -= speed
-    if zengy.input.is_key_down(Key.S):
-        y += speed
-    zengy.draw_rect(x, y, 64.0, 64.0, 0.25, 0.75, 1.0, 1.0)
+```sh
+zengy add scripting-python
 ```
 
-Run again. Change the speed, rectangle size or color and observe the difference. `dt` is elapsed time supplied by the runtime; converting to float matches the generated starter. Drawing is queued each frame, so draw inside `update` rather than only in `start`.
+Create the directory `scripts/` and a file `scripts/main.py`:
 
-To exercise startup and update without a window:
+```python
+def start():
+    print("Game started")
+
+def update(dt):
+    pass
+```
+
+Configure the game manifest:
+
+```toml
+[game]
+title = "My Game"
+width = 1280
+height = 720
+mode = "2d"
+entry_script = "scripts/main.py"
+script_language = "python"
+plugins = []
+```
+
+Run the project again with `zengy run`. This starter demonstrates script lifecycle, not a complete game. The Python provider supports a subset of Python and SDK APIs; use the Zig SDK for broader access.
+
+To exercise startup and updates without a window:
 
 ```sh
 zengy run --headless --ticks 60
 ```
 
-Headless mode is not a visual test. The future generic starter will not force a scripting runtime; this page describes the current one. For complete engine APIs, follow the Zig SDK path.
+Headless execution is not a visual test. Keep the lockfile and project configuration in version control; use `zengy install` to restore dependencies.
 
 ## See also
 
