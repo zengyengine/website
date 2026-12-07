@@ -12,7 +12,7 @@
 | `tests/` | Fixtures, projects and golden captures |
 | Website repository | Public manuals, reference and contribution guides |
 
-`src/core/` does not import higher-level packages. The public SDK exposes integrated namespaces; avoid making every internal module an external dependency. The CI architecture checker reads the classification table in `build/module-classification.md`; keep it synchronized with actual `b.addModule` names.
+`src/core/` does not import higher-level packages. The independent SDK candidate keeps official provider source pins in `tests/integration/official/`, enabled only by `-Dofficial-integrations=true`. The core module graph and default runtime do not import these implementations. Project-owned static compositions use the public runtime build entrypoint instead. The public SDK exposes integrated namespaces; avoid making every internal module an external dependency. The CI architecture checker reads the classification table in `build/module-classification.md`; keep it synchronized with actual `b.addModule` names.
 
 ## See also
 
