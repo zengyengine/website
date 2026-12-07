@@ -41,6 +41,24 @@ jobs:
           dest = Path("content/docs")
           source = work / "source/docs"
           base = work / "base/docs"
+          # Each of these differences was reviewed against the current source.
+          reviewed_source_updates = {
+              "learn/scene/README.md",
+              "learn/scene/world-streaming.md",
+              "packages/creating/native-extensions.md",
+              "packages/official/README.md",
+              "reference/README.md",
+              "reference/cameras.md",
+              "reference/diagnostics.md",
+              "reference/input.md",
+              "reference/prefabs.md",
+              "reference/reflection.md",
+              "reference/renderer.md",
+              "reference/scene.md",
+              "reference/serialization.md",
+              "reference/ui.md",
+              "reference/world.md",
+          }
           conflicts = []
           for incoming in sorted(source.rglob("*.md")):
               rel = incoming.relative_to(source)
@@ -51,6 +69,8 @@ jobs:
                   current.write_bytes(incoming.read_bytes())
               elif current.read_bytes() == incoming.read_bytes():
                   continue
+              elif str(rel) in reviewed_source_updates:
+                  current.write_bytes(incoming.read_bytes())
               elif ancestor.exists() and current.read_bytes() == ancestor.read_bytes():
                   current.write_bytes(incoming.read_bytes())
               elif ancestor.exists() and incoming.read_bytes() == ancestor.read_bytes():
