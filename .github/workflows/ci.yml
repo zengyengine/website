@@ -3,10 +3,14 @@ name: Website CI
 on:
   pull_request:
   push:
-    branches: [main]
+    branches: [main, refac/documentation-migration]
 
 permissions:
   contents: read
+
+concurrency:
+  group: website-ci-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   validate:
@@ -22,7 +26,7 @@ jobs:
       - name: Regenerate documentation
         run: |
           bun run docs:generate
-          git diff --exit-code -- generated
+          git diff --exit-code -- generated public/search-index.json
       - name: Install dependencies
         run: bun install --frozen-lockfile
       - name: Type check
