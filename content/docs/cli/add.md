@@ -21,7 +21,7 @@ plugins = ["physics-jolt"]
 
 The command does not edit this list automatically. A project may also specify an explicit shared-library path. Installed but unselected libraries are not loaded by the candidate runtime.
 
-Static Zig modules and static scripting providers require a project with `build.zig.zon`. Adding the dependency does not automatically compose the runtime or register arbitrary module APIs. Follow the package's integration instructions. Run a project-owned composition with `zengy run --project-runtime` or its `zig build run` step (see [run](run.md)). Automatic project composition and unified removal remain unfinished.
+Static Zig modules and static scripting providers require a project with `build.zig.zon`. Adding the dependency does not yet invoke the composer automatically. The candidate `zengy compose` command generates registration from explicitly supplied local package manifests. Follow the package's integration instructions. Run a project-owned composition with `zengy run --project-runtime` or build its `runtime` step (see [run](run.md)). Automatic install-to-compose wiring and unified removal remain unfinished.
 
 Install only trusted code. `--fork=/path/to/zengy` is a development override for compatible native plugin builds; official source references are selected by the registry, not `--ref`.
 
