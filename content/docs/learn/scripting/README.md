@@ -1,15 +1,12 @@
 # Scripting
 
-Zengy is not tied to one scripting language. The current SDK contains a scripting host and an embedded Python provider. Its exposed functions are smaller than the Zig SDK. A future generic project template does not choose a scripting language; a third-party package must explain how to create its source files, configure its runtime, and register its integration manually.
+The independent SDK candidate supplies a generic scripting host, not a built-in language interpreter. A project selects an optional language provider and registers it with the host. Providers may implement different languages without introducing language-specific branches into core engine code.
 
-The current manifest runtime recognizes `.py` and rejects unsupported extensions; this is an implementation limitation, not a general external-language selection system. No CLI language-selection option is intended. External providers can implement host contracts, but integration into the prebuilt runner is not automatic. Use their documented entrypoints or a custom Zig application.
+The generic runtime accepts an explicit `script_language` alongside `entry_script`. A project-owned static runtime composition can register the selected provider. A precompiled runtime does not automatically gain arbitrary Zig providers by downloading their source code.
+
+Python is an optional PocketPy integration. The SDK does not require it. Its exposed bridge functions are smaller than the Zig SDK. Automatic CLI composition for static providers is pending; the migration's explicit maintainer integration build is for development and tests, not the default consumer build.
 
 ## See also
 
-- [Readme](python/README.md)
-- [Scripting Runtimes](../../packages/creating/scripting-runtimes.md)
-
-## Source reference
-
-- [src/scripting/scripting_host.zig](https://github.com/zengyengine/zengy/blob/main/src/scripting/scripting_host.zig)
-- [apps/runtime/src/runtime_shared.zig](https://github.com/zengyengine/zengy/blob/main/apps/runtime/src/runtime_shared.zig)
+- [Python runtime](../../packages/official/scripting-python.md)
+- [Scripting runtimes](../../packages/creating/scripting-runtimes.md)

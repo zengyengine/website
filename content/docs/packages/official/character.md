@@ -1,16 +1,17 @@
-# Character controller (`official.character`)
+# Character controller
 
-> **Availability:** Repository SDK module (`character`) with optional Jolt `CharacterVirtual` backend adapter
+> **Availability:** Optional static gameplay module; compatible release publication is pending.
 
-Provides a backend-neutral 3D character controller package (`packages/character`) with deterministic movement integration, crouch ceiling clearance, moving platform velocity compensation, edge-triggered grounding events, smooth facing, fixed-alpha visual interpolation, and a `CharacterBackendVTable` contract.
+The [Character package](https://github.com/zengyengine/character) provides backend-neutral 3D character movement, grounding, crouch clearance, moving-platform compensation, facing and visual interpolation. It is selected by the project and is not an exported module of the independent core SDK.
 
 ## Integration modes
 
-- **Headless / custom backend**: Bind any implementation of `character.CharacterBackendVTable` (including `character.MockCharacterBackend` for deterministic tests) via `CharacterService.setBackend`.
-- **Jolt Physics**: Instantiate `character.JoltCharacterAdapter(physics_jolt)` over `physics_jolt.CharacterExtension` (`zengy.physics.jolt.character` v1).
+- **Headless / custom backend:** Bind an implementation of `character.CharacterBackendVTable`, including the mock backend for deterministic tests.
+- **Jolt Physics:** Use `character.JoltCharacterAdapter(physics_jolt)` with the provider's character extension.
+
+Use compatible module instances from the same SDK dependency graph when combining packages.
 
 ## See also
 
-- [Package README](../../../packages/character/README.md)
 - [Jolt physics](physics-jolt.md)
 - [Animation](../../reference/animation.md)

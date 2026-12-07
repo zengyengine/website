@@ -1,20 +1,30 @@
 # zengy add
 
-\`\`\`sh
+```sh
 zengy add physics-jolt
 zengy add navigation
 zengy add owner/repository@v1.0.0
 zengy add ./my-native-package
-\`\`\`
+```
 
-Official package identities are part of the SDK. Optional standalone packages resolve a compatible published version through the [official registry](https://github.com/zengyengine/registry). Registry metadata identifies an immutable source commit, Zig package hash, SDK version and native ABI when applicable. A missing compatible release is an explicit error, not a fallback to a moving branch. The bundled Character, Python, UI Markup and Remote integrations are already present in the composed SDK.
+The independent SDK candidate resolves official package names from the [registry](https://github.com/zengyengine/registry), rather than a built-in list. A compatible published release is required. A source snapshot marked as a migration candidate is not a published release.
 
-Native plugins are compiled into shared libraries under `.zengy/plugins/`. Navigation is a Zig module and needs a Zig project. Its source dependency is added to the project's manifest; import and module registration remain explicit. Only install trusted source code. For local SDK development, `--fork=/path/to/zengy` overrides the package's SDK checkout. Official package versions no longer use `--ref`.
+Official native plugins are installed into commit-addressed project directories under `.zengy/plugins/<package>/<commit>/`. The installer records the entry library for each installed package. Activation is explicit:
 
-The command does not edit the plugin list in `game.toml` or automatically register arbitrary Zig modules.
+```toml
+[game]
+title = "My Game"
+mode = "headless"
+plugins = ["physics-jolt"]
+```
+
+The command does not edit this list automatically. A project may also specify an explicit shared-library path. Installed but unselected libraries are not loaded by the candidate runtime.
+
+Static Zig modules and static scripting providers require a project with `build.zig.zon`. Adding the dependency does not automatically compose the runtime or register arbitrary module APIs. Follow the package's integration instructions. Automatic project composition, dependency locking and unified removal remain unfinished.
+
+Install only trusted code. `--fork=/path/to/zengy` is a development override for compatible native plugin builds; official source references are selected by the registry, not `--ref`.
 
 ## See also
 
 - [CLI](README.md)
 - [Official packages](../packages/official/README.md)
-- [Installer source](https://github.com/zengyengine/zengy/blob/main/tools/cli/install.zig)

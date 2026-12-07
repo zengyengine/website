@@ -1,22 +1,15 @@
 # Use packages
 
-Find the package documentation and choose a version compatible with the engine and your project type. For official native solver packages the current CLI uses `zengy add physics-jolt` (see the install limitations). Native libraries are discovered in `.zengy/plugins/`; they are executable code with host privileges. Static Zig packages must be linked into your game's build and integrated through their documented functions or `app.addPlugin`. Pure libraries need no lifecycle registration.
+The independent SDK candidate has no mandatory official package implementations. Choose extensions in the consuming project and use a published version compatible with its SDK.
 
-```zig
-const inventory = @import("inventory"); // Example external package name
-try app.addPlugin(inventory.InventoryPlugin);
-```
+Native plugins are executable code with host privileges. Install only trusted packages. Declare installed native package names or explicit library paths in `[game].plugins` to activate them. Merely having libraries on disk does not activate them.
 
-This is a conceptual consumer fragment, not an available catalog package. A third-party scripting package likewise supplies its own setup, script files and registration steps. Do not expect automatic language configuration. The CLI does not yet have unified dependency persistence or uninstall. Follow the exact author instructions and record versions in your project.
+Static Zig packages must be linked into the project's build and integrated through documented APIs or module registration. For example, a project can register a custom static provider through its own runtime composition. Pure libraries do not require lifecycle registration. Installing a static package is not the same as building or composing it.
+
+During migration, consult each package's tested SDK version. Registry candidates are not available releases. Unified dependency persistence, automatic static provider composition and removal are pending.
 
 ## See also
 
 - [Add](../cli/add.md)
-- [Readme](official/README.md)
-- [Readme](creating/README.md)
-
-## Source reference
-
-- [tools/cli/install.zig](https://github.com/zengyengine/zengy/blob/main/tools/cli/install.zig)
-- [tools/cli/plugin_commands.zig](https://github.com/zengyengine/zengy/blob/main/tools/cli/plugin_commands.zig)
-- [src/core/app.zig](https://github.com/zengyengine/zengy/blob/main/src/core/app.zig)
+- [Official packages](official/README.md)
+- [Creating packages](creating/README.md)

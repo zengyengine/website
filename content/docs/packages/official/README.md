@@ -1,13 +1,16 @@
 # Official packages
 
-Official integrations are maintained in separate repositories. The [registry](https://github.com/zengyengine/registry) records source snapshots and compatible published releases; the engine composes bundled integrations from immutable source snapshots.
+Official packages are maintained in separate repositories. Official means maintained by the Zengy organization, not a mandatory SDK dependency. The independent SDK defines public contracts and does not select these implementations for a game.
+
+> **Migration status:** The independent SDK and package compatibility tests are being validated. Registry entries marked `migration` are not installable releases.
 
 ## Contents
 
-- [Navigation](navigation.md) — Recast/Detour navmesh cooking and character-agent steering
+- [Character controller](character.md) — Optional static gameplay module.
+- [Navigation](navigation.md) — Optional Recast/Detour navigation module.
+- [Jolt physics](physics-jolt.md) — Optional native physics provider.
+- [Python runtime](scripting-python.md) — Optional static scripting provider.
+- [UI markup](ui-markup.md) — Optional UI frontend.
+- [Remote development](remote.md) — Optional development tooling.
 
-- [Character controller](character.md) — Backend-neutral 3D character movement, grounding, and Jolt adapter
-- [Jolt physics](physics-jolt.md) — Native optional provider
-- [Python runtime](scripting-python.md) — Integrated provider
-- [UI markup](ui-markup.md) — Integrated frontend
-- [Remote development](remote.md) — SDK integration
+Choose packages in the project, not in the SDK. The [registry](https://github.com/zengyengine/registry) records immutable source and release metadata. Maintainer integration tests may explicitly select packages without adding them to the default SDK build.
