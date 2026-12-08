@@ -2,6 +2,17 @@
 import { useEffect, useRef, useState } from 'react';
 
 type Entry = { title: string; route: string; path: string; text: string };
+function isEntry(value: unknown): value is Entry {
+  return (
+    typeof value === 'object' &&
+    value !== null &&
+    'title' in value && typeof value.title === 'string' &&
+    'route' in value && typeof value.route === 'string' &&
+    'path' in value && typeof value.path === 'string' &&
+    'text' in value && typeof value.text === 'string'
+  );
+}
+
 export function Controls() {
   const [theme, setTheme] = useState('dark');
   const [open, setOpen] = useState(false);
@@ -33,7 +44,21 @@ export function Controls() {
   useEffect(() => {
     if (!open || loaded) return;
     const controller = new AbortController(); setError(false);
-    fetch('/search-index.json', {signal: controller.signal}).then(r => { if (!r.ok) throw Error('Search unavailable'); return r.json(); }).then((data: Entry[]) => {setEntries(data); setLoaded(true);}).catch(e => {if (e.name !== 'AbortError') setError(true);});
+    fetch('/search-index.json', { signal: controller.signal })
+      .then(async (response) => {
+        if (!response.ok) throw Error('Search unavailable');
+        const data: unknown = await response.json();
+        if (!Array.isArray(data) || !data.every(isEntry)) {
+          throw Error('Search index has an invalid format');
+        }
+        setEntries(data);
+        setLoaded(true);
+      })
+      .catch((error: unknown) => {
+        if (!(error instanceof Error && error.name === 'AbortError')) {
+          setError(true);
+        }
+      });
     return () => controller.abort();
   }, [open, loaded]);
   const terms = query.toLowerCase().trim().split(/\s+/).filter(Boolean);
