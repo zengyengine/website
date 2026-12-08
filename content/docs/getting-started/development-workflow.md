@@ -8,7 +8,7 @@
 
 The current CLI does not build a custom Zig game, export a standalone game, run arbitrary project tests or manage every package type through one command. A standalone Zig app has its own build file and run target. That advanced workflow is described separately, so ordinary script users do not need to build the engine itself.
 
-Use Git for your game source. `add` does not automatically save the dependency to `game.toml`; document the exact package ref and compatible engine version until reproducible package restoration is available.
+Commit game source, manifest, build files, project marker and zengy.lock.json. Managed add records exact sources in the lock and regenerates composition. Teammates restore with zengy install. Explicit unmanaged plugin selections in game.toml are separate.
 
 ## See also
 

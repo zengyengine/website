@@ -1,7 +1,7 @@
 name: Refresh reviewed documentation
 on:
   push:
-    branches: [refac/documentation-migration]
+    branches: [docs/stable-v03-cleanup]
     paths: ['content/docs/**', '.github/workflows/refresh-reviewed-docs.yml']
   workflow_dispatch:
 permissions:
@@ -11,7 +11,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   regenerate:
-    if: github.ref == 'refs/heads/refac/documentation-migration'
+    if: github.ref == 'refs/heads/docs/stable-v03-cleanup'
     runs-on: ubuntu-24.04
     permissions:
       contents: write
@@ -32,6 +32,6 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add generated public/search-index.json
           if ! git diff --cached --quiet; then
-            git commit -m "docs: regenerate reviewed release guides"
-            git push origin HEAD:refs/heads/refac/documentation-migration
+            git commit -m "docs: regenerate stable 0.3 guides"
+            git push origin HEAD:refs/heads/docs/stable-v03-cleanup
           fi

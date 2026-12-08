@@ -2,7 +2,7 @@
 
 Official packages are maintained in separate repositories. Official means maintained by the Zengy organization, not a mandatory SDK dependency. The independent SDK defines public contracts and does not select these implementations for a game.
 
-> **Migration status:** The independent SDK and package compatibility tests are being validated. Registry entries marked `migration` are not installable releases.
+> **Availability:** All six official packages have v0.1.0 releases compatible with SDK v0.3.0. Select compatible versions from the registry. Unpublished migration snapshots are not releases.
 
 ## Contents
 

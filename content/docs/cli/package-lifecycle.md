@@ -1,4 +1,4 @@
-# Package lifecycle (candidate)
+# Package lifecycle
 
 ```sh
 zengy add navigation
@@ -16,7 +16,7 @@ Managed `add`, `install`, `remove`, `update`, `compose` and `run` serialize thro
 
 Git and local roots require explicit remove/add to change their source. Local native packages use a separate `@local` slot and are rebuilt on managed runs.
 
-These commands are undergoing candidate CI validation. They are not an announcement of published package availability.
+These operations are available in v0.3.0. Package availability depends on the compatible release in the registry.
 
 ## See also
 
