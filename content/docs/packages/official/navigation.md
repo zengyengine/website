@@ -1,18 +1,16 @@
 # Navigation
 
-> **Availability:** Optional statically linked package under packages/navigation
+> **Availability:** Optional static package; v0.1.0 is published for SDK v0.3.0.
 
-navigation_recast implements the backend-neutral zengy.navigation contract with the pinned
-[zrecast](https://github.com/pedronaugusto/zrecast) Recast/Detour provider. The package cooks
-right-handed, Y-up geometry in meters into checksummed, fingerprinted navigation assets and
-provides point projection, bounded path queries, dynamic obstacle overlays, off-mesh link markers,
-bounded debug geometry, and a fixed-update character-agent system. A real Jolt CharacterVirtual
-consumer fixture verifies obstacle detours against a static physics wall.
+The [Navigation package](https://github.com/zengyengine/navigation) implements navigation and Recast/Detour integration. It depends on the optional Character module. A real Jolt CharacterVirtual consumer fixture verifies obstacle detours.
 
-The package depends on the integrated SDK plus the optional character module. It is statically
-linked into Zig applications through a package dependency; it is not a shared library for zengy
-add. See the [package README](../../../packages/navigation/README.md) for bake settings,
-coordinate rules, usage, obstacle behavior, and build commands.
+Install in a compatible managed project:
+
+```sh
+zengy add navigation
+```
+
+The resolver installs the matching Character dependency and the composer registers the selected module. Custom unmanaged Zig consumers integrate it explicitly. Consult the [released package](https://github.com/zengyengine/navigation/tree/v0.1.0) for actual bake settings, coordinate rules, capabilities and limitations.
 
 ## See also
 

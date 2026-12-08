@@ -1,6 +1,6 @@
 # Character controller
 
-> **Availability:** Optional static gameplay module; compatible release publication is pending.
+> **Availability:** Optional static gameplay module; v0.1.0 is published for SDK v0.3.0.
 
 The [Character package](https://github.com/zengyengine/character) provides backend-neutral 3D character movement, grounding, crouch clearance, moving-platform compensation, facing and visual interpolation. It is selected by the project and is not an exported module of the independent core SDK.
 

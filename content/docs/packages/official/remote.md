@@ -1,6 +1,6 @@
 # Remote development
 
-> **Availability:** Optional development tooling; compatible release publication is pending.
+> **Availability:** Optional development tooling; v0.1.0 is published for SDK v0.3.0.
 
 The [Remote package](https://github.com/zengyengine/remote) exposes inspection and development infrastructure. Import the package explicitly in a development application. It is not an integrated namespace of the independent SDK and should not be required by a production game.
 

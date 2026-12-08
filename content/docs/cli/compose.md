@@ -1,6 +1,6 @@
-# zengy compose (candidate)
+# zengy compose
 
-The independent SDK candidate adds a developer-facing composition prototype. It is not yet invoked automatically by `zengy add`.
+Managed projects automatically regenerate composition from the lock during add/install/remove and run. Explicit compose is an advanced operation for manually composed Zig consumers.
 
 For an existing Zig project that declares the SDK and selected local package dependencies, provide their `zengy.toml` manifests in dependency-first order:
 
@@ -26,6 +26,6 @@ zengy run --project-runtime --ticks 120
 
 Static packages must export a consumer-owned build factory and declare registration metadata in their package manifest. The factory receives the existing SDK instance, so the engine does not import the optional package and ECS types are not duplicated. UI frontends declare their format and entrypoint. Native libraries are activated separately through the project manifest.
 
-The generated integration is undergoing CI validation. Automatic acquisition of integration metadata from verified package archives, project scaffolding, install-to-compose wiring, and lifecycle management remain pending. Only compose packages whose source and build scripts you trust.
+Managed installation obtains integration metadata from verified package sources and maintains the lock and generated composition automatically. Explicit composition requires the consumer to provide matching dependencies. Only compose packages whose source and build scripts you trust.
 
-See the [candidate integration contract](https://github.com/zengyengine/zengy/blob/refac/optional-official-packages/tests/integration/project-runtime/INTEGRATION_CONTRACT.md).
+See the [integration contract](https://github.com/zengyengine/zengy/blob/v0.3.0/tests/integration/project-runtime/INTEGRATION_CONTRACT.md).
