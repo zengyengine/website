@@ -10,7 +10,7 @@ zengy run
 
 The project starts without a scripting provider or game logic. The default template (`-T zeng`) is headless. The CLI generates and maintains the runtime composition.
 
-Once the corresponding package release is available in the public registry, select Python explicitly:
+Once the corresponding GitHub release is published, select Python explicitly:
 
 ```sh
 zengy add scripting-python

@@ -10,7 +10,7 @@ The official CLI name is `zengy`. This reference describes the published v0.3.0 
 - [add](add.md) — Install a package
 - [install](install.md) — Restore locked sources and install manifest entries
 - [Package lifecycle](package-lifecycle.md) — Remove and update managed official packages
-- [packages and list-official](packages.md) — Inspect modules and catalog
+- [packages and list-official](packages.md) — Inspect modules and the official GitHub organization
 - [doctor](doctor.md) — Inspect core setup
 - [typings](typings.md) — Legacy Python tooling; provider-owned replacement pending
 - [Package author commands](package-development.md) — Static Zig package tooling

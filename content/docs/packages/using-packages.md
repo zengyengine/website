@@ -6,7 +6,7 @@ Native plugins are executable code with host privileges. Install only trusted pa
 
 Managed static packages are linked and registered by the Project Composer from their integration manifests. Unmanaged Zig projects link and register them through the documented APIs. For example, a project can register a custom static provider through its own runtime composition. Pure libraries do not require lifecycle registration. Installing a static package is not the same as building or composing it.
 
-Consult each package's tested SDK version. Unpublished registry candidates are not releases. The managed CLI supports a shared lockfile, automatic provider composition, exact dependency edges and root removal; validation and publication are separate steps.
+Consult each package's tested SDK version. Unpublished candidates are not releases. The managed CLI supports a shared lockfile, automatic provider composition, exact dependency edges and root removal; validation and publication are separate steps.
 
 ## See also
 
