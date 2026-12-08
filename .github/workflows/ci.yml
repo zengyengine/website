@@ -3,15 +3,16 @@ name: Website CI
 on:
   workflow_dispatch:
   pull_request:
+    branches: [main, 'release/**']
   push:
-    branches: [main, refac/documentation-migration]
+    branches: [main, 'release/**']
 
 permissions:
   contents: read
 
 concurrency:
-  group: website-ci-${{ github.ref }}
-  cancel-in-progress: true
+  group: website-ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   validate:
@@ -21,6 +22,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements-docs.txt
       - uses: oven-sh/setup-bun@v2
       - name: Install documentation tooling
         run: python -m pip install -r requirements-docs.txt
@@ -28,6 +31,11 @@ jobs:
         run: |
           bun run docs:generate
           git diff --exit-code -- generated public/search-index.json
+      - name: Cache Bun downloads
+        uses: actions/cache@v4
+        with:
+          path: ~/.bun/install/cache
+          key: bun-downloads-v1-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('bun.lock') }}
       - name: Install dependencies
         run: bun install --frozen-lockfile
       - name: Type check
