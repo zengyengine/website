@@ -24,7 +24,7 @@ version = "0.1.0"
 source = "../shared"
 ```
 
-An omitted source resolves through the official registry. A Git source requires an explicit tag or commit and is locked to an immutable commit and archive hash. Local paths are relative to the declaring editable package; remote manifests cannot request local paths. The candidate resolves dependencies before dependents, rejects incompatible versions and cycles, and preserves shared dependencies on removal.
+An omitted source resolves through the official registry. A Git source requires an explicit tag or commit and is locked to an immutable commit and archive hash. Local paths are relative to the declaring editable package; remote manifests cannot request local paths. The managed resolver orders dependencies before dependents, rejects incompatible versions and cycles, and preserves shared dependencies on removal.
 
 Static packages can import a dependency's selected module in their `createZengyModule` build function. Do not link a second SDK instance into a managed composition. Runtime capabilities remain the responsibility of the module graph.
 
