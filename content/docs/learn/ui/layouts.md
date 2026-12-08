@@ -11,4 +11,4 @@ Arrange controls with rows, columns and spacing.
 
 ## Source reference
 
-- [src/ui/ui_core.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/ui/ui_core.zig)
+- [src/ui/ui_core.zig](https://github.com/zengyengine/zengy/blob/main/src/ui/ui_core.zig)

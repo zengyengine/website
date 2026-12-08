@@ -11,5 +11,5 @@
 
 ## Source reference
 
-- [src/core/app.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/core/app.zig)
-- [src/core/abi.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/core/abi.zig)
+- [src/core/app.zig](https://github.com/zengyengine/zengy/blob/main/src/core/app.zig)
+- [src/core/abi.zig](https://github.com/zengyengine/zengy/blob/main/src/core/abi.zig)

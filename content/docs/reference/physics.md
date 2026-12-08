@@ -11,7 +11,7 @@ Components: `RigidBody`, `Collider`, `ColliderOf`, `Velocity`, `ExternalForce`, 
 
 ## Source reference
 
-- [src/physics/physics.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/physics/physics.zig)
-- [src/physics/components.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/physics/components.zig)
-- [src/physics/world/physics_world.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/physics/world/physics_world.zig)
-- [src/physics/backend/cabi.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/physics/backend/cabi.zig)
+- [src/physics/physics.zig](https://github.com/zengyengine/zengy/blob/main/src/physics/physics.zig)
+- [src/physics/components.zig](https://github.com/zengyengine/zengy/blob/main/src/physics/components.zig)
+- [src/physics/world/physics_world.zig](https://github.com/zengyengine/zengy/blob/main/src/physics/world/physics_world.zig)
+- [src/physics/backend/cabi.zig](https://github.com/zengyengine/zengy/blob/main/src/physics/backend/cabi.zig)

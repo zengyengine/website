@@ -3,16 +3,14 @@
 ```sh
 zengy install
 ```
-Alias: `zengy i`. Reads `[game].plugins` from `game.toml` and sends each entry to the native package installer. An empty list is a no-op. `--fork=<checkout>` can select a local engine. Unlike `add`, this command does not parse `--ref` in the inspected implementation.
 
-The same `plugins` list is also interpreted by runtime as explicit shared-library paths; install specs that are not library paths are ignored by that runtime, which auto-discovers `.zengy/plugins/`. Conversely, an explicit library path is not a reliable install spec. Treat this as a current manifest limitation, not a unified dependency model. Keep reproducible installation instructions with your project and do not rely on `install` alone to restore everything.
+Alias: `zengy i`. The managed-project candidate restores registry and Git sources from the version, commit and hash recorded in `zengy.lock.json`, without resolving newer releases through the registry. It can still require network access to download those pinned archives. Native libraries are rebuilt when necessary and composition is regenerated for managed projects.
+
+The command also processes explicit native plugin selections in `game.toml`. An explicit shared-library path is checked for existence rather than treated as an install spec. Installed but unselected libraries are not loaded by directory discovery. A local checkout may be selected for native development using `--fork=<checkout>` or `ZENGY_FORK`.
+
+Editable local entries are restored from the relative source directory stored in the lock. The same directory layout and integration metadata must be available. Interrupted managed operations can recover their recorded metadata; see [Package lifecycle](package-lifecycle.md).
 
 ## See also
 
-- [Readme](README.md)
-
-## Source reference
-
-- [tools/cli/main.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/tools/cli/main.zig)
-- [tools/cli/install.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/tools/cli/install.zig)
-- [apps/runtime/src/runtime_shared.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/apps/runtime/src/runtime_shared.zig)
+- [CLI](README.md)
+- [Package lifecycle](package-lifecycle.md)

@@ -8,6 +8,6 @@ Start with a user-facing requirement and identify the existing public contract. 
 
 ## Source reference
 
-- [src/physics/backend/interface.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/physics/backend/interface.zig)
-- [src/scripting/scripting_host.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/scripting/scripting_host.zig)
-- [src/core/app.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/core/app.zig)
+- [src/physics/backend/interface.zig](https://github.com/zengyengine/zengy/blob/main/src/physics/backend/interface.zig)
+- [src/scripting/scripting_host.zig](https://github.com/zengyengine/zengy/blob/main/src/scripting/scripting_host.zig)
+- [src/core/app.zig](https://github.com/zengyengine/zengy/blob/main/src/core/app.zig)

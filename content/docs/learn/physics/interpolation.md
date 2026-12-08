@@ -11,6 +11,6 @@ Smooth visual movement between fixed ticks.
 
 ## Source reference
 
-- [src/physics/components.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/physics/components.zig)
-- [src/physics/systems/sync.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/physics/systems/sync.zig)
-- [src/scene/incremental.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/scene/incremental.zig)
+- [src/physics/components.zig](https://github.com/zengyengine/zengy/blob/main/src/physics/components.zig)
+- [src/physics/systems/sync.zig](https://github.com/zengyengine/zengy/blob/main/src/physics/systems/sync.zig)
+- [src/scene/incremental.zig](https://github.com/zengyengine/zengy/blob/main/src/scene/incremental.zig)

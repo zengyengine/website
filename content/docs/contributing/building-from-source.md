@@ -8,6 +8,6 @@ From the repository root, build the CLI with `zig build cli`. Build the native r
 
 ## Source reference
 
-- [build/tools.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/build/tools.zig)
-- [build/modules.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/build/modules.zig)
-- [build/apps.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/build/apps.zig)
+- [build/tools.zig](https://github.com/zengyengine/zengy/blob/main/build/tools.zig)
+- [build/modules.zig](https://github.com/zengyengine/zengy/blob/main/build/modules.zig)
+- [build/apps.zig](https://github.com/zengyengine/zengy/blob/main/build/apps.zig)

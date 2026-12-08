@@ -9,7 +9,7 @@
 | Cannot read `game.toml` | Run from the project root. |
 | Script import fails | Run through Zengy, not CPython; check supported APIs. |
 | Physics does nothing | Confirm an active compatible solver; core without backend is not a simulation. |
-| Native package build fails | Verify Git/curl/tar, Zig, source revision and SDK dependency; Rapier needs Rust. |
+| Native package build fails | Verify Git/curl/tar, Zig, source revision and SDK dependency. |
 | ABI mismatch | Do not mix native packages from a different engine revision. |
 | Desktop starter fails | Capture runtime logs; check driver/runtime and UI service initialization. |
 
@@ -22,6 +22,6 @@ First run `zengy doctor` and then `zengy run --headless --ticks 1` from a dispos
 
 ## Source reference
 
-- [tools/cli/main.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/tools/cli/main.zig)
-- [tools/cli/project.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/tools/cli/project.zig)
-- [apps/runtime/src/main.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/apps/runtime/src/main.zig)
+- [tools/cli/main.zig](https://github.com/zengyengine/zengy/blob/main/tools/cli/main.zig)
+- [tools/cli/project.zig](https://github.com/zengyengine/zengy/blob/main/tools/cli/project.zig)
+- [apps/runtime/src/main.zig](https://github.com/zengyengine/zengy/blob/main/apps/runtime/src/main.zig)

@@ -11,6 +11,6 @@ Use the `zengy.renderer.gizmos` and `geometry` namespaces for debug shapes when 
 
 ## Source reference
 
-- [src/renderer/gizmos/gizmos.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/renderer/gizmos/gizmos.zig)
-- [src/renderer/geometry/shapes.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/renderer/geometry/shapes.zig)
-- [examples/visual-gizmos/main.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/examples/visual-gizmos/main.zig)
+- [src/renderer/gizmos/gizmos.zig](https://github.com/zengyengine/zengy/blob/main/src/renderer/gizmos/gizmos.zig)
+- [src/renderer/geometry/shapes.zig](https://github.com/zengyengine/zengy/blob/main/src/renderer/geometry/shapes.zig)
+- [examples/visual-gizmos/main.zig](https://github.com/zengyengine/zengy/blob/main/examples/visual-gizmos/main.zig)

@@ -10,4 +10,4 @@ Run `zig build run-procedural-world` and `zig build test-procedural-world`. Gene
 
 ## Source reference
 
-- [examples/plugins/procedural-world/main.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/examples/plugins/procedural-world/main.zig)
+- [examples/plugins/procedural-world/main.zig](https://github.com/zengyengine/zengy/blob/main/examples/plugins/procedural-world/main.zig)

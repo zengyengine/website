@@ -8,6 +8,6 @@ Run `zig build run-headless`, `zig build test-physics-scenes`, `zig build test-g
 
 ## Source reference
 
-- [examples/physics/main.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/examples/physics/main.zig)
-- [apps/runtime/src/runtime_shared.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/apps/runtime/src/runtime_shared.zig)
-- [build/examples.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/build/examples.zig)
+- [examples/physics/main.zig](https://github.com/zengyengine/zengy/blob/main/examples/physics/main.zig)
+- [apps/runtime/src/runtime_shared.zig](https://github.com/zengyengine/zengy/blob/main/apps/runtime/src/runtime_shared.zig)
+- [build/examples.zig](https://github.com/zengyengine/zengy/blob/main/build/examples.zig)

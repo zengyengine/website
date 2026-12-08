@@ -1,22 +1,25 @@
 # Project structure
 
-The current `new` command creates:
+A managed project has a generated Zig build and a game manifest. After packages are added, the important files include:
 
 ```text
 my-game/
 ├── game.toml
-├── scripts/main.py
-├── typings/zengy/__init__.pyi
-├── typings/zengy/input.pyi
-├── typings/zengy/Key.pyi
-└── pyrightconfig.json
+├── build.zig
+├── build.zig.zon
+├── zengy.lock.json
+├── .zengy-project
+├── .gitignore
+├── src/
+└── .zengy/
+    └── generated/
+        ├── packages.zig
+        └── composition.zig
 ```
 
-`game.toml` sets title, dimensions, mode, entry script and optional native libraries. `scripts/` is your gameplay code; the typings files provide editor completion, not a separate Python installation. When installing native packages, the CLI may create `packages/`, `third_party/` and `.zengy/cache/` or `.zengy/plugins/`. The latter contains executable native libraries. Keep your source and configuration in version control; treat build/cache outputs as generated, and keep any required package references reproducible.
+The lockfile records exact package sources and dependencies. Commit it, the game manifest, project marker and build files. The generated composition and caches can be restored by `zengy install`. The scaffold does not select a scripting language. Create scripts and assets as needed after selecting the appropriate providers.
 
-You may create an `assets/` directory yourself; it is a convention, not a generated directory or automatic importer. Do not assume changes are hot-reloaded. Run the game from its root so relative paths resolve correctly.
-
-A future generic template may generate different files. Its selection is based on `-t`/`--template`, not programming language. Follow an external scripting package's own instructions to create its files and register its runtime.
+Use `-T zeng` for headless and `-T edge` for desktop. A managed project's build compiles the runtime, not an arbitrary user-owned Zig executable. Do not edit generated composition manually. Run the game from the project root so relative paths resolve correctly.
 
 ## See also
 
@@ -25,5 +28,5 @@ A future generic template may generate different files. Its selection is based o
 
 ## Source reference
 
-- [tools/cli/project.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/tools/cli/project.zig)
-- [tools/cli/install.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/tools/cli/install.zig)
+- [tools/cli/project.zig](https://github.com/zengyengine/zengy/blob/main/tools/cli/project.zig)
+- [tools/cli/install.zig](https://github.com/zengyengine/zengy/blob/main/tools/cli/install.zig)

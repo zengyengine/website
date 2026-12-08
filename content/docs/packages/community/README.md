@@ -1,6 +1,6 @@
 # Community packages
 
-Community packages may be published in independent Git repositories. There is no central package registry or search service in the current CLI. A trusted native package can be installed from `owner/repository@tag` or a local directory; static Zig packages follow their author instructions. Names in tutorials such as inventory or navigation are examples, not published catalog entries. Check the package license, platform support, engine revision and tests before using it.
+Community packages may be published in independent Git repositories. The official registry lists official packages; community GitHub and local sources can be installed explicitly without being listed there. A managed project can add a trusted static module, UI frontend or native extension from `owner/repository@tag`, a full commit pin or a local directory. The package must declare a compatible `zengy.toml` integration manifest. See [Dependencies](../creating/dependencies.md) and [add](../../cli/add.md). Names in tutorials such as inventory or navigation are examples, not published catalog entries. Check the package license, platform support, engine revision and tests before using it.
 
 ## See also
 
@@ -9,5 +9,5 @@ Community packages may be published in independent Git repositories. There is no
 
 ## Source reference
 
-- [tools/cli/install.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/tools/cli/install.zig)
-- [tools/cli/plugin_commands.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/tools/cli/plugin_commands.zig)
+- [tools/cli/install.zig](https://github.com/zengyengine/zengy/blob/main/tools/cli/install.zig)
+- [tools/cli/plugin_commands.zig](https://github.com/zengyengine/zengy/blob/main/tools/cli/plugin_commands.zig)

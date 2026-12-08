@@ -10,5 +10,5 @@ Run `zig build run-visual-ui -Dzengy-profile=desktop`. Create a panel with a lab
 
 ## Source reference
 
-- [examples/visual-ui/main.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/examples/visual-ui/main.zig)
-- [src/ui/ui_core.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/ui/ui_core.zig)
+- [examples/visual-ui/main.zig](https://github.com/zengyengine/zengy/blob/main/examples/visual-ui/main.zig)
+- [src/ui/ui_core.zig](https://github.com/zengyengine/zengy/blob/main/src/ui/ui_core.zig)

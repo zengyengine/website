@@ -11,5 +11,5 @@
 
 ## Source reference
 
-- [src/audio/audio.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/audio/audio.zig)
-- [src/audio/backends/zaudio/audio_zaudio.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/audio/backends/zaudio/audio_zaudio.zig)
+- [src/audio/audio.zig](https://github.com/zengyengine/zengy/blob/main/src/audio/audio.zig)
+- [src/audio/backends/zaudio/audio_zaudio.zig](https://github.com/zengyengine/zengy/blob/main/src/audio/backends/zaudio/audio_zaudio.zig)

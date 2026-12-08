@@ -11,5 +11,5 @@ Use the integrated `zengy` SDK for built-in domains; do not install them one by 
 
 ## Source reference
 
-- [tools/cli/catalog.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/tools/cli/catalog.zig)
-- [src/zengy.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/zengy.zig)
+- [tools/cli/catalog.zig](https://github.com/zengyengine/zengy/blob/main/tools/cli/catalog.zig)
+- [src/zengy.zig](https://github.com/zengyengine/zengy/blob/main/src/zengy.zig)

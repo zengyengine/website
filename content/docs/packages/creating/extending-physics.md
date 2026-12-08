@@ -11,6 +11,6 @@ Schedule work in `.fixed_update` after `physics.SetSyncIn.name` and before `phys
 
 ## Source reference
 
-- [src/physics/backend/interface.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/physics/backend/interface.zig)
-- [src/physics/world/physics_world.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/physics/world/physics_world.zig)
-- [examples/physics/explosion_plugin.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/examples/physics/explosion_plugin.zig)
+- [src/physics/backend/interface.zig](https://github.com/zengyengine/zengy/blob/main/src/physics/backend/interface.zig)
+- [src/physics/world/physics_world.zig](https://github.com/zengyengine/zengy/blob/main/src/physics/world/physics_world.zig)
+- [examples/physics/explosion_plugin.zig](https://github.com/zengyengine/zengy/blob/main/examples/physics/explosion_plugin.zig)

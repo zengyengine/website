@@ -8,5 +8,5 @@ Write in English, start with a practical task, show real commands and public API
 
 ## Source reference
 
-- [tools/cli/main.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/tools/cli/main.zig)
-- [src/zengy.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/zengy.zig)
+- [tools/cli/main.zig](https://github.com/zengyengine/zengy/blob/main/tools/cli/main.zig)
+- [src/zengy.zig](https://github.com/zengyengine/zengy/blob/main/src/zengy.zig)

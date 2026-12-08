@@ -8,6 +8,6 @@ The release workflow resolves a version tag, builds ReleaseSafe artifacts and pu
 
 ## Source reference
 
-- [.github/workflows/release.yml](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/.github/workflows/release.yml)
-- [tools/ci/resolve_release.py](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/tools/ci/resolve_release.py)
-- [build/tools.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/build/tools.zig)
+- [.github/workflows/release.yml](https://github.com/zengyengine/zengy/blob/main/.github/workflows/release.yml)
+- [tools/ci/resolve_release.py](https://github.com/zengyengine/zengy/blob/main/tools/ci/resolve_release.py)
+- [build/tools.zig](https://github.com/zengyengine/zengy/blob/main/build/tools.zig)

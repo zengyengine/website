@@ -1,13 +1,11 @@
 # UI markup
 
-> **Availability:** Integrated frontend
+> **Availability:** Optional static UI frontend; compatible release publication is pending.
 
-The optional frontend translates a small HTML-like markup vocabulary to UiTree. Access it through `zengy.ui.markup.parseIntoTree` or the manifest's `ui` path. It is not a web browser or complete CSS parser. No standalone official CLI installation is needed; use the SDK or matching runtime.
+The [UI markup package](https://github.com/zengyengine/ui-markup) translates a small HTML-like markup vocabulary into the engine's UiTree. It is not a web browser or complete CSS parser. Use the external module's `parseIntoTree` function, rather than a built-in SDK markup namespace.
+
+A project-owned runtime composition can select the frontend for a UI document. The engine's UI core and widgets remain available without this package.
 
 ## See also
 
-- [Using Packages](../using-packages.md)
-
-## Source reference
-
-- [packages/ui/markup/src/ui_markup.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/packages/ui/markup/src/ui_markup.zig)
+- [Using packages](../using-packages.md)

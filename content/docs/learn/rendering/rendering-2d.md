@@ -18,5 +18,5 @@ Configure an active orthographic camera. Sprite properties include width, height
 
 ## Source reference
 
-- [src/renderer/render_2d/render_2d.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/renderer/render_2d/render_2d.zig)
-- [examples/visual-2d/main.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/examples/visual-2d/main.zig)
+- [src/renderer/render_2d/render_2d.zig](https://github.com/zengyengine/zengy/blob/main/src/renderer/render_2d/render_2d.zig)
+- [examples/visual-2d/main.zig](https://github.com/zengyengine/zengy/blob/main/examples/visual-2d/main.zig)

@@ -11,4 +11,4 @@ Regenerates `typings/zengy/__init__.pyi`, `input.pyi`, `Key.pyi` and `pyrightcon
 
 ## Source reference
 
-- [tools/cli/project.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/tools/cli/project.zig)
+- [tools/cli/project.zig](https://github.com/zengyengine/zengy/blob/main/tools/cli/project.zig)

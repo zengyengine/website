@@ -11,6 +11,6 @@ The `Sensor` component and `SensorEntered`/`SensorExited` contracts allow a prov
 
 ## Source reference
 
-- [src/physics/components.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/physics/components.zig)
-- [src/physics/collision/events.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/physics/collision/events.zig)
-- [examples/physics/kinematic_and_sensors.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/examples/physics/kinematic_and_sensors.zig)
+- [src/physics/components.zig](https://github.com/zengyengine/zengy/blob/main/src/physics/components.zig)
+- [src/physics/collision/events.zig](https://github.com/zengyengine/zengy/blob/main/src/physics/collision/events.zig)
+- [examples/physics/kinematic_and_sensors.zig](https://github.com/zengyengine/zengy/blob/main/examples/physics/kinematic_and_sensors.zig)

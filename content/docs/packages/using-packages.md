@@ -1,22 +1,15 @@
 # Use packages
 
-Find the package documentation and choose a version compatible with the engine and your project type. For official native solver packages the current CLI uses `zengy add physics-jolt` (see the install limitations). Native libraries are discovered in `.zengy/plugins/`; they are executable code with host privileges. Static Zig packages must be linked into your game's build and integrated through their documented functions or `app.addPlugin`. Pure libraries need no lifecycle registration.
+The independent SDK candidate has no mandatory official package implementations. Choose extensions in the consuming project and use a published version compatible with its SDK.
 
-```zig
-const inventory = @import("inventory"); // Example external package name
-try app.addPlugin(inventory.InventoryPlugin);
-```
+Native plugins are executable code with host privileges. Install only trusted packages. Managed projects activate installed native packages through the generated composition. Unmanaged projects declare installed native package names or explicit library paths in `[game].plugins` to activate them. Merely having libraries on disk does not activate them.
 
-This is a conceptual consumer fragment, not an available catalog package. A third-party scripting package likewise supplies its own setup, script files and registration steps. Do not expect automatic language configuration. The CLI does not yet have unified dependency persistence or uninstall. Follow the exact author instructions and record versions in your project.
+Managed static packages are linked and registered by the Project Composer from their integration manifests. Unmanaged Zig projects link and register them through the documented APIs. For example, a project can register a custom static provider through its own runtime composition. Pure libraries do not require lifecycle registration. Installing a static package is not the same as building or composing it.
+
+During migration, consult each package's tested SDK version. Registry candidates are not available releases. The managed candidate supports a shared lockfile, automatic provider composition, exact dependency edges and root removal; validation and publication are separate steps.
 
 ## See also
 
 - [Add](../cli/add.md)
-- [Readme](official/README.md)
-- [Readme](creating/README.md)
-
-## Source reference
-
-- [tools/cli/install.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/tools/cli/install.zig)
-- [tools/cli/plugin_commands.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/tools/cli/plugin_commands.zig)
-- [src/core/app.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/core/app.zig)
+- [Official packages](official/README.md)
+- [Creating packages](creating/README.md)

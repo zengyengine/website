@@ -11,6 +11,6 @@ Register with `zengy.renderer.prism.registerPluginHook(app, descriptor)` during 
 
 ## Source reference
 
-- [src/renderer/prism/core/extensions.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/renderer/prism/core/extensions.zig)
-- [src/renderer/prism/prism.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/renderer/prism/prism.zig)
-- [examples/plugins/fog-of-war/plugin.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/examples/plugins/fog-of-war/plugin.zig)
+- [src/renderer/prism/core/extensions.zig](https://github.com/zengyengine/zengy/blob/main/src/renderer/prism/core/extensions.zig)
+- [src/renderer/prism/prism.zig](https://github.com/zengyengine/zengy/blob/main/src/renderer/prism/prism.zig)
+- [examples/plugins/fog-of-war/plugin.zig](https://github.com/zengyengine/zengy/blob/main/examples/plugins/fog-of-war/plugin.zig)

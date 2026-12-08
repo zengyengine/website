@@ -11,6 +11,6 @@ Reuse a collection of entities as one authored object.
 
 ## Source reference
 
-- [src/scene/prefab/prefab.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/scene/prefab/prefab.zig)
-- [src/scene/prefab/json_loader.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/scene/prefab/json_loader.zig)
-- [src/scene/prefab/cooked.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/scene/prefab/cooked.zig)
+- [src/scene/prefab/prefab.zig](https://github.com/zengyengine/zengy/blob/main/src/scene/prefab/prefab.zig)
+- [src/scene/prefab/json_loader.zig](https://github.com/zengyengine/zengy/blob/main/src/scene/prefab/json_loader.zig)
+- [src/scene/prefab/cooked.zig](https://github.com/zengyengine/zengy/blob/main/src/scene/prefab/cooked.zig)

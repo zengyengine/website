@@ -20,5 +20,5 @@ Change the pose to follow a character; smoothing and collision avoidance are app
 
 ## Source reference
 
-- [src/renderer/camera/camera.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/renderer/camera/camera.zig)
-- [examples/visual-camera/main.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/examples/visual-camera/main.zig)
+- [src/renderer/camera/camera.zig](https://github.com/zengyengine/zengy/blob/main/src/renderer/camera/camera.zig)
+- [examples/visual-camera/main.zig](https://github.com/zengyengine/zengy/blob/main/examples/visual-camera/main.zig)

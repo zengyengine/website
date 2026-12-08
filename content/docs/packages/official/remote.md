@@ -1,14 +1,11 @@
 # Remote development
 
-> **Availability:** SDK integration
+> **Availability:** Optional development tooling; compatible release publication is pending.
 
-The remote package exposes development/inspection infrastructure through `zengy.remote`. Use its public types and tests to integrate with a controlled development environment. Do not expose inspection endpoints to untrusted networks without reviewing transport, authentication and access policy. This is not a game multiplayer framework or a package currently listed by `add`.
+The [Remote package](https://github.com/zengyengine/remote) exposes inspection and development infrastructure. Import the package explicitly in a development application. It is not an integrated namespace of the independent SDK and should not be required by a production game.
+
+Do not expose inspection endpoints to untrusted networks without reviewing transport, authentication and access policy. This is not a multiplayer game networking framework.
 
 ## See also
 
-- [Using Packages](../using-packages.md)
-
-## Source reference
-
-- [packages/remote/src/remote.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/packages/remote/src/remote.zig)
-- [packages/remote/tests/remote_tests.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/packages/remote/tests/remote_tests.zig)
+- [Using packages](../using-packages.md)

@@ -15,5 +15,5 @@ Local transforms are relative to parents; global transforms are derived. 3D rota
 
 ## Source reference
 
-- [src/scene/incremental.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/scene/incremental.zig)
-- [src/renderer/render_3d/render_3d.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/renderer/render_3d/render_3d.zig)
+- [src/scene/incremental.zig](https://github.com/zengyengine/zengy/blob/main/src/scene/incremental.zig)
+- [src/renderer/render_3d/render_3d.zig](https://github.com/zengyengine/zengy/blob/main/src/renderer/render_3d/render_3d.zig)

@@ -19,5 +19,5 @@ Register the material through `MaterialRegistry.add`, then attach its handle to 
 
 ## Source reference
 
-- [src/renderer/render_3d/pbr.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/renderer/render_3d/pbr.zig)
-- [examples/visual-pbr/main.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/examples/visual-pbr/main.zig)
+- [src/renderer/render_3d/pbr.zig](https://github.com/zengyengine/zengy/blob/main/src/renderer/render_3d/pbr.zig)
+- [examples/visual-pbr/main.zig](https://github.com/zengyengine/zengy/blob/main/examples/visual-pbr/main.zig)

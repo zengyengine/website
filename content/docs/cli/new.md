@@ -2,14 +2,17 @@
 
 ```sh
 zengy new my-game
+zengy new my-game -T zeng
+zengy new my-game --template edge
 ```
-Creates `my-game/game.toml`, a Python starter in `scripts/main.py`, three stub files and `pyrightconfig.json`. Use a nonexistent directory: current scaffolding creates/truncates files without an overwrite guard. It takes the project name as its next argument; no template selector exists yet. It does not generate a Zig build project. Future selection will use only `-t` or `--template` to choose a project template; scripting integration is independent and manual.
+
+The managed-project candidate creates a Zig project, a game manifest, a managed profile marker and generated runtime composition. No optional package or scripting language is installed implicitly. The initial Zeng preset selects headless; Edge selects desktop. These preset contents are provisional, not a final template distribution contract.
+
+During SDK development, configure `ZENGY_SDK_SOURCE` with a local SDK checkout or immutable SDK archive. The release CLI is intended to provide a pinned SDK source automatically. The target directory must not already exist.
+
+Commit `build.zig`, `build.zig.zon`, `game.toml`, `.zengy-project` and the lockfile when present. Do not commit the generated `.zengy/` cache. Use `zengy install` to restore dependencies after checkout.
 
 ## See also
 
-- [Readme](README.md)
-
-## Source reference
-
-- [tools/cli/project.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/tools/cli/project.zig)
-- [tools/cli/main.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/tools/cli/main.zig)
+- [CLI](README.md)
+- [Using packages](../packages/using-packages.md)

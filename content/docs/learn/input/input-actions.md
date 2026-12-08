@@ -11,5 +11,5 @@ Use `InputMap` in `zengy.platform.input` to bind actions such as move or interac
 
 ## Source reference
 
-- [src/platform/input/input.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/src/platform/input/input.zig)
-- [examples/visual-gamepad/main.zig](https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/examples/visual-gamepad/main.zig)
+- [src/platform/input/input.zig](https://github.com/zengyengine/zengy/blob/main/src/platform/input/input.zig)
+- [examples/visual-gamepad/main.zig](https://github.com/zengyengine/zengy/blob/main/examples/visual-gamepad/main.zig)
