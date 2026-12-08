@@ -1,1 +1,1 @@
-{"pages":203,"manualPages":203,"fallbackLinks":[{"from":"docs/packages/official/navigation.md","target":"packages/navigation/README.md"},{"from":"docs/reference/persistence.md","target":"src/serialization/persistence.zig"},{"from":"docs/reference/persistence.md","target":"src/core/reflection.zig"}]}
+{"pages":203,"manualPages":203,"fallbackLinks":[{"from":"docs/reference/persistence.md","target":"src/serialization/persistence.zig"},{"from":"docs/reference/persistence.md","target":"src/core/reflection.zig"}]}
