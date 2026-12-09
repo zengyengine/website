@@ -13,3 +13,4 @@ Build behavior from data. Start with entities and components, then schedule syst
 - [Time](time.md) — Move at the same rate at different frame rates.
 - [States](states.md) — Keep menu, gameplay and pause behavior separate.
 - [Relationships](relationships.md) — Model ownership, groups and links without embedding raw pointers.
+- [Custom type adapters](custom-type-adapters.md) — Give a type its own saved representation when its fields cannot describe it.
