@@ -45,4 +45,4 @@ Run `zengy run`. The target positions are deterministic and overlap is a simple 
 ## Source reference
 
 - [tools/cli/project.zig](https://github.com/zengyengine/zengy/blob/main/tools/cli/project.zig)
-- [packages/scripting/python/typings/zengy/__init__.pyi](https://github.com/zengyengine/scripting-python/blob/main/typings/zengy/__init__.pyi)
+- [scripting-python/src/stubs/core.pyi](https://github.com/zengyengine/scripting-python/blob/main/src/stubs/core.pyi)

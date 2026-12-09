@@ -25,6 +25,8 @@ jobs:
           cache: pip
           cache-dependency-path: requirements-docs.txt
       - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
       - name: Install documentation tooling
         run: python -m pip install -r requirements-docs.txt
       - name: Regenerate documentation
@@ -38,6 +40,8 @@ jobs:
           key: bun-downloads-v1-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('bun.lock') }}
       - name: Install dependencies
         run: bun install --frozen-lockfile
+      - name: Generate Cloudflare binding types
+        run: bun run cf-typegen
       - name: Type check
         run: bun run check
       - name: Build website

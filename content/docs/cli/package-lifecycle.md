@@ -8,7 +8,7 @@ zengy update navigation@0.1.0
 zengy remove navigation
 ```
 
-The managed lock stores direct roots, dependency edges, integration manifests and source identities. Registry/Git sources carry immutable commits and archive hashes; editable local sources carry relative paths. Removal prunes only dependencies not required by any remaining root, and refuses removal of packages still needed by another root. Dependencies explicitly added by the project remain selected even when a dependent is removed.
+The managed lock stores direct roots, dependency edges, integration manifests and source identities. GitHub and Git sources carry immutable commits and archive hashes; editable local sources carry relative paths. Removal prunes only dependencies not required by any remaining root, and refuses removal of packages still needed by another root. Dependencies explicitly added by the project remain selected even when a dependent is removed.
 
 Update resolves one direct root while retaining other roots and their pins. A root required by another root cannot be updated independently by this initial implementation. Explicit native selections in the game manifest may require manual adjustments. Runtime composition pins native libraries by revision; installed artifacts are retained as inactive cache when removed.
 
@@ -16,7 +16,7 @@ Managed `add`, `install`, `remove`, `update`, `compose` and `run` serialize thro
 
 Git and local roots require explicit remove/add to change their source. Local native packages use a separate `@local` slot and are rebuilt on managed runs.
 
-These operations are available in v0.3.0. Package availability depends on the compatible release in the registry.
+These operations are available in v0.3.0. Package availability depends on a compatible `v<version>` tag in the package's GitHub repository.
 
 ## See also
 

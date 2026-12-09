@@ -11,3 +11,4 @@ Current embedded PocketPy 2.2.0 subset, not CPython. The runtime supplies the `z
 - [Events](events.md) — Send events
 - [Drawing](drawing.md) — Draw rectangles
 - [API reference](api-reference.md) — Supported Python functions
+- [Generated modules](generated-modules.md) — Package APIs and editor stubs (SDK 0.4 development line)

@@ -8,5 +8,7 @@ Python is an optional PocketPy integration. The SDK does not require it. Its exp
 
 ## See also
 
+- [Generic scripting API](api.md) — descriptors, execution semantics, trust boundaries (SDK 0.4 development line)
+- [Python generated modules](python/generated-modules.md)
 - [Python runtime](../../packages/official/scripting-python.md)
 - [Scripting runtimes](../../packages/creating/scripting-runtimes.md)

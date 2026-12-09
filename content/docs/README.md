@@ -13,7 +13,7 @@ Choose the path that fits your goal. You do not need to compile the engine repos
 
 ## Version and availability
 
-Source baseline: Zengy SDK 0.3.0 and the consolidated managed-project implementation. The SDK v0.3.0 and six official v0.1.0 packages are published. Managed composition and a clean public registry smoke passed. This manual describes the stable release, not unreleased development commands. The minimum Zig version declared by this checkout is 0.17.1. A released binary and installed native package must target compatible SDK/ABI revisions.
+Source baseline: Zengy SDK 0.3.0 and the consolidated managed-project implementation. The SDK v0.3.0 and six official v0.1.0 packages are published. Managed composition and a clean public install smoke passed for the registry-based CLI. The GitHub-convention CLI branch was verified with fresh consumers installing the gameplay packages, not yet released. This manual describes the stable release, not unreleased development commands. The minimum Zig version declared by this checkout is 0.17.1. A released binary and installed native package must target compatible SDK/ABI revisions.
 
 - **Current:** present in the inspected source.
 - **Provider-dependent:** a contract exists, but the chosen provider determines availability.
