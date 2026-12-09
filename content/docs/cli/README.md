@@ -12,7 +12,7 @@ The official CLI name is `zengy`. This reference describes the published v0.3.0 
 - [Package lifecycle](package-lifecycle.md) — Remove and update managed official packages
 - [packages and list-official](packages.md) — Inspect modules and the official GitHub organization
 - [doctor](doctor.md) — Inspect core setup
-- [typings](typings.md) — Legacy Python tooling; provider-owned replacement pending
+- [script typings](script.md) — Provider-generated editor stubs (SDK 0.4 development line)
 - [Package author commands](package-development.md) — Static Zig package tooling
 - [Project configuration](project-configuration.md) — game.toml
 - [test-scenario](test-scenario.md) — Built-in diagnostic scenario
