@@ -20,6 +20,79 @@ Registration is a transactional batch owned by one module: an invalid descriptor
 
 A package registers only when the host provides the registry, and declares `engine.script.api/1` as an optional capability. Without a scripting host the package works unchanged as a plain Zig module.
 
+## End-to-end example: exposing a package capability
+
+### 1. Package author: register descriptors in Zig
+
+Declare `engine.script.api/1` as an optional capability on your `engine.Module`, and register enums, records, functions, reflected components and events only when `ApiRegistry` is present:
+
+```zig
+const std = @import("std");
+const engine = @import("engine");
+const api = engine.scripting.script_api;
+
+pub const Exertion = enum(u8) {
+    walk,
+    sprint,
+    pub const script_namespace = "stamina";
+};
+
+pub const SpentEvent = struct {
+    overshoot: f32,
+    pub const script_namespace = "stamina";
+};
+
+pub const Stamina = struct {
+    current: f32,
+    max: f32,
+};
+
+fn drain(ctx: *api.CallContext, who: engine.EntityHandle, amount: f32, mode: Exertion) !f32 {
+    _ = ctx;
+    _ = who;
+    return if (mode == .sprint) amount * 2.0 else amount;
+}
+
+const fns = [_]api.FunctionDesc{
+    api.functionFrom("stamina", "drain", drain, .{
+        .param_names = &.{ "who", "amount", "mode" },
+        .access = .write,
+        .doc = "Drains stamina from an entity.",
+    }),
+};
+
+fn registerScriptApi(app: *engine.App, owner_id: u64) !void {
+    const reg = app.resources.get(api.ApiRegistry) orelse return;
+    try reg.register(owner_id, .{
+        .enums = &.{api.enumDescOf(Exertion)},
+        .records = &.{api.recordDescOf(SpentEvent)},
+        .components = &.{.{ .namespace = "stamina", .name = "Stamina", .writable = true }},
+        .functions = &fns,
+    });
+}
+```
+
+### 2. Game author: select a provider and generate stubs
+
+Add a scripting provider to your managed game, configure `game.toml`, and generate editor stubs:
+
+```sh
+zengy add scripting-python
+zengy add ../stamina-pkg
+zengy script typings
+zengy run
+```
+
+```toml
+[game]
+title = "Stamina Demo"
+mode = "headless"
+entry_script = "scripts/main.py"
+script_language = "python"
+```
+
+Every scripting provider reads the same `engine.script.api/1` registry, so `stamina` works in Python without any Python-specific code in `stamina-pkg`.
+
 ## Intentional exposure
 
 Nothing is exposed by reflection alone. A component is reachable from scripts only when a `ComponentDesc` grants it, and then only with the declared access (`read_only` rejects writes). Native methods are never exposed automatically. If a capability is not described, it does not exist for scripts. Review the descriptor list, which `zengy script typings` and the catalog JSON make visible, as the scripting surface of your game.

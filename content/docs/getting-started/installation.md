@@ -24,6 +24,32 @@ zig version
 
 ## 2. Install the CLI and runtime
 
+### Quick install (recommended)
+
+The installer scripts download the latest stable GitHub release bundle for your platform, verify its SHA-256 digest and size against `manifest.json`, and install it per user without administrator access.
+
+**Windows (PowerShell):**
+
+```powershell
+irm https://raw.githubusercontent.com/zengyengine/zengy/main/tools/install.ps1 | iex
+```
+
+- Installs into `%LOCALAPPDATA%\Programs\Zengy\versions\<tag>` with a `current` junction and adds `current` to your user `PATH`.
+- Repeat the command (or pass `-Action update`) to update; pass `uninstall` to remove marker-verified versions and the `PATH` entry.
+
+**Linux (x86_64) and macOS (arm64):**
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/zengyengine/zengy/main/tools/install.sh | bash
+```
+
+- Installs into `~/.local/share/zengy/versions/<tag>` with a `current` symlink and updates `~/.profile` plus your bash/zsh startup files.
+- Repeat the command (or pass `update`) to update; pass `-s -- uninstall` to remove marker-verified versions and the `PATH` block.
+
+Open a new terminal after installing or uninstalling. The installer scripts always fetch `releases/latest` and do not accept a version pin; to install a specific older release, use the manual archive steps below.
+
+### Manual archive install
+
 Open [Zengy releases](https://github.com/zengyengine/zengy/releases). Choose a release that matches this documentation and your platform. The inspected release workflow targets Windows x64 ZIP, Linux x64 TAR.GZ and macOS arm64 TAR.GZ; those are build targets, not proof that a matching release is currently published. If no compatible bundle exists, use the contributor source-build guide or wait for the maintainers to publish one.
 
 Extract the **whole** archive, keeping `zengy`, `zengy-runtime`, SDL3/wgpu runtime libraries and the `sdk/` development-library directory together. Do not copy only the CLI binary. Add the extracted directory to PATH. On Windows the binaries have `.exe` extensions; on Unix ensure the executables have execute permission. For example:
@@ -37,7 +63,7 @@ On Windows, use `where.exe zengy` and `where.exe zig`; on Unix, use `command -v 
 
 ## 3. Additional requirements
 
-A matching desktop bundle should include its native runtime libraries. Host graphics/audio/window libraries and drivers may still be required on Linux. The package installer uses Zig and, for some sources, Git, curl and tar. The optional embedded Python provider does not require CPython or pip. Do not install a separate graphics SDK merely to use a compatible binary bundle.
+The installer and release bundles include the pinned SDL3 and wgpu-native runtime/development libraries, but they do **not** install Zig (`0.17.1` is required separately to build managed projects). Host graphics/audio/window libraries (such as the Vulkan loader/driver and SDL3 system dependencies) may still be required on Linux. The package installer uses Zig and, for some sources, Git, curl and tar. The optional embedded Python provider does not require CPython or pip. Do not install a separate graphics SDK merely to use a compatible binary bundle.
 
 ## 4. Create a project
 

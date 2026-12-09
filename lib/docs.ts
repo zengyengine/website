@@ -9,7 +9,7 @@ export const tree = navigation.tree as NavNode[];
 export const order = navigation.order;
 // This snapshot predates the repository transfer. Its source commit remains in
 // the original repository, so keep the historical link.
-export const sourceBase = 'https://github.com/fhorray/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/';
+export const sourceBase = 'https://github.com/zengyengine/zengy/blob/1ca549efea4f577a7674b0d8fa34eb70ef8459d5/';
 export const sections = [
   { title: 'Getting started', path: '/learn/getting-started', description: 'Install the tools and build your first game.' },
   { title: 'Learn Zengy', path: '/learn/guide', description: 'Explore the SDK, game systems and scripting.' },
