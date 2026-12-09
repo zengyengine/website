@@ -16,7 +16,7 @@ A Zig type opts in with a `pub const reflection` declaration. It sets `namespace
 - `codec.encodeTyped` and `codec.decodeTyped` store a checksummed envelope with the stable type identity and schema version. `codec.decodeMigrated` upgrades older versions through explicit `Migration` steps, one per version. Decoding enforces `Limits` for depth, payload size, string length and element count.
 - Types whose representation is not structural declare `reflection_adapter`. See [Custom type adapters](../learn/fundamentals/custom-type-adapters.md).
 
-Not available yet: reflection of resources, and unload handling for schemas that still have live values.
+Plugin schemas are revoked after the world's entities are destroyed, during shutdown or module rollback, so no component outlives its schema. Reflection of resources is not available yet.
 
 ## See also
 
