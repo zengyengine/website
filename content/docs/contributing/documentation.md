@@ -1,12 +1,5 @@
 # Documentation contributions
 
-Write in English, start with a practical task, show real commands and public APIs, and link to reference and source. Mark partial/provider-dependent behavior. Use the exact CLI binary built by the documented revision; change public examples to `zeng` only after the executable and release are implemented. Generic templates use `-t`/`--template` when available; no language-selection flag. Keep architecture plans, ADRs, audits and temporary handoffs out of `docs/`. Update the central manual and keep directory READMEs short. Check links and execute complete examples when possible; label untested fragments.
+Write in English, start with a practical task, show commands and public APIs that exist, and link to the reference and source. Mark partial and provider-dependent behavior. Use Zig Build for current project instructions; keep the Zengy 0.3 CLI guide in the versioned archive and do not present it as the current setup flow.
 
-## See also
-
-- [Readme](README.md)
-
-## Source reference
-
-- [tools/cli/main.zig](https://github.com/zengyengine/zengy/blob/main/tools/cli/main.zig)
-- [src/zengy.zig](https://github.com/zengyengine/zengy/blob/main/src/zengy.zig)
+Keep architecture plans, audits, and temporary handoffs out of the user documentation. Update the central manual and keep directory indexes short. Check links and execute complete examples when possible; identify code fragments that are not standalone.

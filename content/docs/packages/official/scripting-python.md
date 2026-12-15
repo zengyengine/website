@@ -1,12 +1,5 @@
-# Python runtime
+# Python scripting package
 
-> **Availability:** Optional static scripting provider; v0.1.0 is published for SDK v0.3.0.
+The PocketPy-based Python provider is an optional package maintained at [zengyengine/scripting-python](https://github.com/zengyengine/scripting-python). It is not imported by the core SDK and is not required for a Zig game. Add a compatible provider dependency and register it explicitly according to its package documentation.
 
-PocketPy implements a Python subset and supplies `zengy` bridge functions and IDE stubs. It is maintained at [zengyengine/scripting-python](https://github.com/zengyengine/scripting-python). No external CPython installation is required. The independent SDK does not import this package. Managed projects select it with zengy add scripting-python; set script_language and entry_script in game.toml. Unmanaged consumers register the provider explicitly.
-
-Arbitrary pip modules, full CPython compatibility and unrestricted ECS/physics access are not guaranteed. Managed runtime composition is available. From the SDK 0.4 development line, `zengy script typings` generates IDE stubs for the project's registered scripting API; see [Python generated modules](../../learn/scripting/python/generated-modules.md).
-
-## See also
-
-- [Using packages](../using-packages.md)
-- [Scripting](../../learn/scripting/README.md)
+Python tooling, including any editor stubs or language-specific generation, is owned by the provider. Arbitrary pip modules, full CPython compatibility, and unrestricted ECS or physics access are not implied. Check the provider's README and tests for its supported language subset, API surface, and compatibility.

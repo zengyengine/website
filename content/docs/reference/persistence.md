@@ -30,5 +30,5 @@ The persistence module tests cover slot roundtrips across a reopened store, sett
 
 ## Source reference
 
-- [src/serialization/persistence.zig](../../src/serialization/persistence.zig)
-- [src/core/reflection.zig](../../src/core/reflection.zig)
+- [src/serialization/persistence.zig](https://github.com/zengyengine/zengy/blob/main/src/serialization/persistence.zig)
+- [src/core/reflection.zig](https://github.com/zengyengine/zengy/blob/main/src/core/reflection.zig)

@@ -20,6 +20,6 @@ Regenerate after `zengy add`, `zengy remove`, `zengy update` or any change to th
 
 ## See also
 
-- [Generic scripting API](../learn/scripting/api.md)
-- [Python generated modules](../learn/scripting/python/generated-modules.md)
+- [Generic scripting API](../../learn/scripting/api.md)
+- [Python generated modules](../../learn/scripting/python/generated-modules.md)
 - [Readme](README.md)

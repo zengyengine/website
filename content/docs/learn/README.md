@@ -1,6 +1,6 @@
 # Learn Zengy
 
-Start with a running project and choose the SDK or scripting path. Zig is the primary API for building games with full engine access. The script runtime exposes a smaller surface. Examples marked SDK snippets assume an initialized app or system context; they are not standalone scripts.
+Use Zig as the primary language and Zig Build as the build system. Headless simulation and testing do not require a GPU or window. Desktop rendering, physics solvers, scripting, and UI frontends are optional providers chosen by the game.
 
 - [Fundamentals](fundamentals/README.md)
 - [Scenes and assets](scene/README.md)
@@ -11,9 +11,6 @@ Start with a running project and choose the SDK or scripting path. Zig is the pr
 - [UI](ui/README.md)
 - [Audio](audio/README.md)
 - [Scripting](scripting/README.md)
+- [Advanced integrations](../advanced/README.md)
 
-## See also
-
-- [First Game](../getting-started/first-game.md)
-- [Zig Projects](../getting-started/zig-projects.md)
-- [Readme](../examples/README.md)
+Examples assume a Zig game built with the SDK unless a provider is named. See [getting started](../getting-started/README.md) to create a consumer project.

@@ -1,14 +1,7 @@
 # First package
 
-Create a minimal reusable Zig plugin.
+Start a normal Zig package and add the Zengy SDK as a dependency for its public module and tests. Keep `build.zig.zon` as the package metadata and dependency manifest.
 
-From a parent directory, run `zengy plugin new community.health my-health`, then `zengy plugin add-engine /path/to/zengy my-health`. Inspect the generated manifest, source and Zig build files. Use `zengy plugin build my-health` and `zengy plugin test my-health`. The legacy starter alone is not a managed integration. Add zengy.toml and the createZengyModule factory shown in the [static provider fixture](https://github.com/zengyengine/zengy/tree/v0.3.0/tests/integration/composer/provider). A managed game can then install it with `zengy add ../my-health` and automatically compose it; unmanaged Zig consumers wire their own build. Keep public APIs in the root module and test actual consumer integration.
+A static engine extension should expose a public build factory such as `createZengyModule`. Its exact signature is a package API; follow the current SDK integration guide and ensure the factory receives the SDK instance selected by the consuming game. The package can also expose a runtime module descriptor with explicit capabilities and requirements. Zig Build dependencies and runtime module requirements are distinct contracts.
 
-## See also
-
-- [Readme](README.md)
-- [Using Packages](../using-packages.md)
-
-## Source reference
-
-- [tools/cli/plugin_commands.zig](https://github.com/zengyengine/zengy/blob/main/tools/cli/plugin_commands.zig)
+Test the package independently, then add it as a dependency to a small external game and test the real consumer integration. Do not rely on the Zengy CLI, generated composition, an official package allowlist, or private engine implementation imports.

@@ -1,18 +1,7 @@
-# Navigation
+# Navigation package
 
-> **Availability:** Optional static package; v0.1.0 is published for SDK v0.3.0.
+Navigation is an optional package maintained at [zengyengine/navigation](https://github.com/zengyengine/navigation). It depends on Character. Declare both compatible source dependencies in the game project.
 
-The [Navigation package](https://github.com/zengyengine/navigation) implements navigation and Recast/Detour integration. It depends on the optional Character module. A real Jolt CharacterVirtual consumer fixture verifies obstacle detours.
+The project's build should use a single SDK dependency for both package factories, pass the selected Character module to Navigation, and explicitly register the runtime modules. The SDK `ModuleRegistry` resolves runtime capabilities and lifecycle order.
 
-Install in a compatible managed project:
-
-```sh
-zengy add navigation
-```
-
-The resolver installs the matching Character dependency and the composer registers the selected module. Custom unmanaged Zig consumers integrate it explicitly. Consult the [released package](https://github.com/zengyengine/navigation/tree/v0.1.0) for actual bake settings, coordinate rules, capabilities and limitations.
-
-## See also
-
-- [Navigation API](../../reference/navigation.md)
-- [Character controller](character.md)
+Read the package README and tests for supported bake settings, coordinate rules, capabilities, and platform constraints.

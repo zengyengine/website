@@ -15,4 +15,4 @@ Commit `build.zig`, `build.zig.zon`, `game.toml`, `.zengy-project` and the lockf
 ## See also
 
 - [CLI](README.md)
-- [Using packages](../packages/using-packages.md)
+- [Using packages](../../packages/using-packages.md)

@@ -1,32 +1,20 @@
 # Project structure
 
-A managed project has a generated Zig build and a game manifest. After packages are added, the important files include:
+A Zengy game is an ordinary Zig project. The project owns gameplay, dependencies, composition, assets, tests, and distribution:
 
 ```text
 my-game/
-├── game.toml
-├── build.zig
-├── build.zig.zon
-├── zengy.lock.json
-├── .zengy-project
-├── .gitignore
+├── assets/
 ├── src/
-└── .zengy/
-    └── generated/
-        ├── packages.zig
-        └── composition.zig
+│   ├── main.zig
+│   └── gameplay/
+├── tests/
+├── build.zig
+└── build.zig.zon
 ```
 
-The lockfile records exact package sources and dependencies. Commit it, the game manifest, project marker and build files. The generated composition and caches can be restored by `zengy install`. The scaffold does not select a scripting language. Create scripts and assets as needed after selecting the appropriate providers.
+`build.zig.zon` records Zig dependencies and package metadata. `build.zig` selects the Zengy SDK/profile, imports the SDK module, builds the game, and defines steps such as `run`, `test`, or `dist`. Application source registers gameplay modules and any explicitly selected providers with the SDK.
 
-Use `-T zeng` for headless and `-T edge` for desktop. A managed project's build compiles the runtime, not an arbitrary user-owned Zig executable. Do not edit generated composition manually. Run the game from the project root so relative paths resolve correctly.
+There is no required Zengy project manifest, separate lockfile, package cache, or generated composition directory. Zig's package manager resolves declared dependencies. A project may organize source and build helpers however it prefers.
 
-## See also
-
-- [Project Configuration](../cli/project-configuration.md)
-- [Development Workflow](development-workflow.md)
-
-## Source reference
-
-- [tools/cli/project.zig](https://github.com/zengyengine/zengy/blob/main/tools/cli/project.zig)
-- [tools/cli/install.zig](https://github.com/zengyengine/zengy/blob/main/tools/cli/install.zig)
+Use a headless profile for simulation and tests that do not need a window or GPU. Desktop providers and native dependencies are optional and should be selected in the project's build.
