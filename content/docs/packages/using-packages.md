@@ -1,15 +1,11 @@
-# Use packages
+# Using packages
 
-The independent SDK has no mandatory official package implementations. Choose extensions in the consuming project and use a published version compatible with its SDK.
+Declare each dependency in the game's `build.zig.zon` using Zig's package manager. Use an immutable URL and hash for published projects, or a local path while developing against a checkout. The game chooses package versions and owns their composition.
 
-Native plugins are executable code with host privileges. Install only trusted packages. Managed projects activate installed native packages through the generated composition. Unmanaged projects declare installed native package names or explicit library paths in `[game].plugins` to activate them. Merely having libraries on disk does not activate them.
+A static package commonly exposes a `createZengyModule` build factory. Call it from the project's `build.zig`, passing the one SDK dependency selected for the game and any required package modules. Then add the resulting module to the game's import table and register the package's runtime module through the SDK. Follow the package's own README for its exact factory signature and lifecycle contract.
 
-Managed static packages are linked and registered by the Project Composer from their integration manifests. Unmanaged Zig projects link and register them through the documented APIs. For example, a project can register a custom static provider through its own runtime composition. Pure libraries do not require lifecycle registration. Installing a static package is not the same as building or composing it.
+Zig Build handles source dependencies. The SDK `ModuleRegistry` handles runtime capability requirements, dependency ordering, startup, and teardown. A Zig dependency does not automatically activate a runtime module. Registration order alone should not replace declared capability requirements.
 
-Consult each package's tested SDK version. Unpublished candidates are not releases. The managed CLI supports a shared lockfile, automatic provider composition, exact dependency edges and root removal; validation and publication are separate steps.
+Native shared-library packages use the public C ABI and `PluginHost`. The project is responsible for building or obtaining trusted libraries, declaring their paths, and including them with the game distribution. Loading a library grants it native code execution in the game process; use packages you trust.
 
-## See also
-
-- [Add](../cli/add.md)
-- [Official packages](official/README.md)
-- [Creating packages](creating/README.md)
+Scripting languages and UI frontends are optional providers. Their setup and language-specific tools belong to each provider. No provider is required by the SDK.

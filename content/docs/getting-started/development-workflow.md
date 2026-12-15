@@ -1,22 +1,15 @@
 # Development workflow
 
-1. Create a project once, using a new directory.
-2. Edit its gameplay files in your code editor.
-3. Run `zengy run` from the project root. Stop and rerun after changes.
-4. When needed, add a compatible package. Read its setup instructions before running third-party build code.
-5. Run `zengy run --headless --ticks 60` for a basic script-runtime smoke check. For Zig gameplay, write unit tests and use the SDK test workflow.
+Use the Zig Build steps defined by your project:
 
-The current CLI does not build a custom Zig game, export a standalone game, run arbitrary project tests or manage every package type through one command. A standalone Zig app has its own build file and run target. That advanced workflow is described separately, so ordinary script users do not need to build the engine itself.
+```sh
+zig build
+zig build run
+zig build test
+```
 
-Commit game source, manifest, build files, project marker and zengy.lock.json. Managed add records exact sources in the lock and regenerates composition. Teammates restore with zengy install. Explicit unmanaged plugin selections in game.toml are separate.
+The starter provides a headless `run` and `test`. A project may add desktop, asset processing, benchmark, and `dist` steps as needed. Zig resolves the dependencies declared in `build.zig.zon`; package source and runtime composition remain explicit in the game.
 
-## See also
+Keep the dependency manifest and fingerprint under version control. Use immutable release archives for published game dependencies and local path dependencies while developing against a nearby engine checkout. Select providers deliberately and check their platform prerequisites.
 
-- [Readme](../cli/README.md)
-- [Using Packages](../packages/using-packages.md)
-- [Zig Projects](zig-projects.md)
-
-## Source reference
-
-- [tools/cli/main.zig](https://github.com/zengyengine/zengy/blob/main/tools/cli/main.zig)
-- [tools/cli/install.zig](https://github.com/zengyengine/zengy/blob/main/tools/cli/install.zig)
+Use a headless build for deterministic systems and lifecycle tests. Add desktop or GPU tests only for behavior that requires those providers. For the old managed CLI workflow, consult the [0.3 archive](../0.3/cli/README.md).

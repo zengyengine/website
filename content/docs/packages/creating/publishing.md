@@ -1,15 +1,10 @@
 # Publishing packages
 
-Distribute an independently versioned package.
+Publish an independently versioned source repository with a clear license, version tag, Zig manifest, README, tests, and examples. Document supported SDK versions, Zig toolchain, targets, public entrypoint, whether integration is static or native, native requirements, and known limitations. Pin source dependencies and test a clean consumer build on every advertised platform.
 
-Publish a source repository with a clear license, version tag, matching Zig manifest and README. Document supported engine versions, installation path (static or native), requirements, public entrypoint, examples and limitations. Pin external dependencies; avoid floating branches. Test clean installation on every advertised platform. There is no Zengy registry submission command or marketplace yet.
+The game developer selects a package through Zig's dependency manager. There is no global Zengy package catalog or publication command. Official and community packages follow the same SDK extension contracts.
 
 ## See also
 
-- [Readme](README.md)
-- [Using Packages](../using-packages.md)
-
-## Source reference
-
-- [tools/cli/plugin_commands.zig](https://github.com/zengyengine/zengy/blob/main/tools/cli/plugin_commands.zig)
-- [tools/cli/install.zig](https://github.com/zengyengine/zengy/blob/main/tools/cli/install.zig)
+- [Create a package](README.md)
+- [Using packages](../using-packages.md)

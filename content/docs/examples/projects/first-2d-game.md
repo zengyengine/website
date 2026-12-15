@@ -1,8 +1,8 @@
-# First 2D game
+# First 2D game exercise
 
-> **Availability:** Playable script exercise
+This page is a small gameplay exercise for a game that has already composed a compatible Python scripting provider and exposed the functions used below. The script API is provider-specific; verify it against the selected provider's documentation before using it.
 
-Create the starter, then replace `scripts/main.py` with the following small collect-the-target game. Use WASD, collect the green rectangle, and watch the score in the log. No unimplemented physics or scripting calls are required.
+The sample demonstrates movement, collecting a target, and a score counter. Keep the script in your game project and run it through the game target defined by your own `build.zig`; the SDK does not provide a script runner command.
 
 ```python
 import zengy
@@ -35,14 +35,3 @@ def update(dt):
     zengy.draw_rect(x, y, 32, 32, 0.2, 0.5, 1.0, 1.0)
     zengy.draw_rect(target_x, target_y, 32, 32, 0.3, 0.9, 0.4, 1.0)
 ```
-
-Run `zengy run`. The target positions are deterministic and overlap is a simple screen-space check. Adjust dimensions if you change the manifest. This authored exercise is source-compatible in intent but not execution-tested for this archive.
-
-## See also
-
-- [Readme](../README.md)
-
-## Source reference
-
-- [tools/cli/project.zig](https://github.com/zengyengine/zengy/blob/main/tools/cli/project.zig)
-- [scripting-python/src/stubs/core.pyi](https://github.com/zengyengine/scripting-python/blob/main/src/stubs/core.pyi)

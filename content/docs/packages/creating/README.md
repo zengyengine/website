@@ -1,20 +1,13 @@
-# Create packages
+# Creating packages
 
-For authors of reusable extensions. The integration mechanism is separate from distribution; use the public SDK whenever possible.
+Create a Zig package with `zig init`, `build.zig`, `build.zig.zon`, public module sources, tests, and documentation. You do not need a Zengy authoring CLI or a global integration manifest. Packages should work through ordinary Zig dependencies and public SDK contracts.
 
-## Contents
+For a static extension, expose a documented build factory that accepts the consuming project's selected SDK dependency and its required dependency modules. Avoid creating a second copy of the SDK. Describe runtime module registration and capabilities separately from Zig build dependencies.
 
-- [First package](first-package.md) — Create a minimal reusable Zig plugin.
-- [Package structure](package-structure.md) — Organize distribution and runtime integration.
-- [Plugin API](plugin-api.md) — Register your package behavior in a game.
-- [Configuration](configuration.md) — Provide typed settings without global mutable defaults.
-- [Dependencies](dependencies.md) — Compose packages without duplicating lifecycle graphs.
-- [Components and systems](components-and-systems.md) — Define reusable gameplay and its scheduler contract.
-- [Resources and events](resources-and-events.md) — Expose services while cleaning up owned registrations.
-- [Extending physics](extending-physics.md) — Build a solver-independent gameplay package.
-- [Extending rendering](extending-rendering.md) — Insert a pass at a documented Prism hook.
-- [Custom asset importers](asset-importers.md) — Implement an importer without editing engine core.
-- [Native extensions](native-extensions.md) — Integrate C, C++ or Rust through the versioned host.
-- [Scripting runtime packages](scripting-runtimes.md) — Integrate a language without teaching the CLI about it.
-- [Testing packages](testing.md) — Validate behavior and lifecycle independently of the engine repository.
-- [Publishing packages](publishing.md) — Distribute an independently versioned package.
+- [First package](first-package.md)
+- [Package structure](package-structure.md)
+- [Dependencies](dependencies.md)
+- [Testing](testing.md)
+- [Native extensions](native-extensions.md)
+- [Scripting runtime packages](scripting-runtimes.md)
+- [Publishing](publishing.md)

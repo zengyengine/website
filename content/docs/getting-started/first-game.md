@@ -1,62 +1,22 @@
-# Your first game
+# Build your first game
 
-Create a managed desktop project using a matching Zengy distribution:
+Start with the [`template-zig` starter](https://github.com/zengyengine/zengy/tree/release/0.4/template-zig), or create a normal Zig project with `zig init`. The starter runs a deterministic headless simulation and defines `run` and `test` steps.
 
-```sh
-zengy new my-game -T edge
-cd my-game
-zengy run
-```
+For local development, point the `zengy` dependency in `build.zig.zon` at a checkout of the engine. For a published game, use `zig fetch --save` with the immutable archive URL for the chosen Zengy release and commit the resulting manifest and fingerprint.
 
-The project starts without a scripting provider or game logic. The default template (`-T zeng`) is headless. The CLI generates and maintains the runtime composition.
-
-Once the corresponding GitHub release is published, select Python explicitly:
+Run the starter:
 
 ```sh
-zengy add scripting-python
+zig build run
+zig build test
 ```
 
-Create the directory `scripts/` and a file `scripts/main.py`:
+The game's `build.zig` selects the SDK profile and exposes its public module to the game code. The game owns its module registration, package dependencies, and build steps. The headless starter needs no GPU, window, official package, or scripting VM.
 
-```python
-def start():
-    print("Game started")
-
-def update(dt):
-    pass
-```
-
-Configure the game manifest:
-
-```toml
-[game]
-title = "My Game"
-width = 1280
-height = 720
-mode = "2d"
-entry_script = "scripts/main.py"
-script_language = "python"
-plugins = []
-```
-
-Run the project again with `zengy run`. This starter demonstrates script lifecycle, not a complete game. The Python provider supports a subset of Python and SDK APIs; use the Zig SDK for broader access.
-
-To exercise startup and updates without a window:
-
-```sh
-zengy run --headless --ticks 60
-```
-
-Headless execution is not a visual test. Keep the lockfile and project configuration in version control; use `zengy install` to restore dependencies.
+To add desktop rendering or scripting, declare the corresponding provider package in the game's `build.zig.zon`, then explicitly wire it into the project build and runtime. Follow the provider's own compatibility and platform instructions. See [Using packages](../packages/using-packages.md).
 
 ## See also
 
-- [Project Structure](project-structure.md)
-- [Zig Projects](zig-projects.md)
-- [Readme](../learn/scripting/python/README.md)
-
-## Source reference
-
-- [tools/cli/project.zig](https://github.com/zengyengine/zengy/blob/main/tools/cli/project.zig)
-- [apps/runtime/src/main.zig](https://github.com/zengyengine/zengy/blob/main/apps/runtime/src/main.zig)
-- [apps/runtime/src/runtime_shared.zig](https://github.com/zengyengine/zengy/blob/main/apps/runtime/src/runtime_shared.zig)
+- [Project structure](project-structure.md)
+- [Development workflow](development-workflow.md)
+- [Migrate from 0.3](../migration/0.3-to-0.4.md)

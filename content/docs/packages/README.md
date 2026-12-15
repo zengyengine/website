@@ -1,15 +1,12 @@
 # Packages
 
-A package is a distributable unit of code. It can contain a library, one or more statically composed Zig plugins, a native shared-library integration, a scripting provider, or another reusable feature. A plugin is an integration entrypoint, not a separate package ecosystem.
+Zengy uses Zig's package manager for dependencies. A game declares the packages it uses in `build.zig.zon`, then wires public package modules explicitly in its `build.zig` and application code. Official and community packages use the same integration contracts.
 
-Use the integrated `zengy` SDK for built-in domains; do not install them one by one. Only the two native physics solvers are in the current CLI's official installable catalog. Other integrations are built with the SDK/runtime or available for explicit composition.
+The core SDK does not download or select packages, and it works without any official provider. Add only packages your game needs. Keep package versions and compatibility constraints aligned with the SDK release.
 
 - [Use packages](using-packages.md)
 - [Official packages](official/README.md)
 - [Community packages](community/README.md)
 - [Create packages](creating/README.md)
 
-## Source reference
-
-- [tools/cli/catalog.zig](https://github.com/zengyengine/zengy/blob/main/tools/cli/catalog.zig)
-- [src/zengy.zig](https://github.com/zengyengine/zengy/blob/main/src/zengy.zig)
+For older managed installation instructions, see the [0.3 package CLI archive](../0.3/cli/packages.md).

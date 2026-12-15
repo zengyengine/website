@@ -1,25 +1,7 @@
 # First Python script
 
-The current CLI produces `scripts/main.py`. Replace it with:
+Python is an optional scripting provider. Add a compatible provider dependency to your game's `build.zig.zon`, then follow the provider repository's instructions to expose the API and register the provider with the game's `ScriptingHost`.
 
-```python
-import zengy
+The provider may support lifecycle hooks such as `start` and `update`; the accepted module shape, imports, and available functions are provider-specific. Use its README and examples as the source of truth. A Python source file is executed by the selected runtime provider, not by CPython unless the provider explicitly documents that mode.
 
-def start():
-    zengy.log("Hello from Zengy")
-
-def update(dt):
-    zengy.draw_rect(100, 100, 64, 64, 0.25, 0.75, 1.0, 1.0)
-```
-
-Run `zengy run`. Use `zengy run --headless --ticks 5` to check hooks without a window. A future generic template will require adding the script and configuration yourself according to the provider documentation.
-
-## See also
-
-- [Readme](README.md)
-
-## Source reference
-
-- [packages/scripting/python/src/scripting_python.zig](https://github.com/zengyengine/scripting-python/blob/main/src/scripting_python.zig)
-- [scripting-python/src/stubs/core.pyi](https://github.com/zengyengine/scripting-python/blob/main/src/stubs/core.pyi)
-- [apps/runtime/src/runtime_shared.zig](https://github.com/zengyengine/zengy/blob/main/apps/runtime/src/runtime_shared.zig)
+The game owns its run and headless test steps in `build.zig`. No Zengy CLI command or language selection is involved.

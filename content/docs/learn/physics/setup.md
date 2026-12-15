@@ -1,23 +1,7 @@
 # Enable physics
 
-Install and verify a compatible solver before using physics.
+The SDK provides physics contracts; a solver is an optional provider. Add a compatible solver package to the game's `build.zig.zon`, compose it through the provider's public build integration, and register its runtime module or native backend explicitly.
 
-The SDK includes `zengy.physics`. Without an attached solver, it does not simulate rigid bodies. The CLI catalog recognizes `physics-jolt`.
+Check the solver package's version compatibility, native prerequisites, ABI, and license. A headless game can run physics without a window or GPU when the selected solver supports that profile. Do not load mutually exclusive backends unless the provider documents that configuration.
 
-```sh
-zengy list-official
-zengy add physics-jolt
-zengy run --headless --ticks 60
-```
-The add command is implemented but a clean-project install may fail because the package references the SDK via a relative path. A matching local checkout with `--fork` is the current development workaround; see CLI add for prerequisites. The headless runtime reports `physics_backend` and `physics_steps`. Installing a solver does not expose physics operations to Python automatically. For Zig apps, register the chosen backend through its documented module or native host. Do not load both exclusive solvers.
-
-## See also
-
-- [Readme](README.md)
-- [Zig Projects](../../getting-started/zig-projects.md)
-
-## Source reference
-
-- [src/physics/physics.zig](https://github.com/zengyengine/zengy/blob/main/src/physics/physics.zig)
-- [tools/cli/install.zig](https://github.com/zengyengine/zengy/blob/main/tools/cli/install.zig)
-- [packages/physics/jolt/build.zig.zon](https://github.com/zengyengine/physics-jolt/blob/main/build.zig.zon)
+The game's own Zig Build steps define how to execute a bounded headless simulation and its tests.

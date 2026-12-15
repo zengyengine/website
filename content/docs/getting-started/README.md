@@ -1,13 +1,13 @@
 # Getting started
 
-Start with a compatible binary bundle, create a project, and make your first change. No engine architecture knowledge is required.
+Zengy 0.4 is a Zig SDK. A game is a regular Zig project built with Zig Build; the project chooses and composes its engine modules and optional providers.
 
-## Contents
+- [Install Zig and add the SDK](installation.md)
+- [Build your first game](first-game.md)
+- [Project structure](project-structure.md)
+- [Development workflow](development-workflow.md)
+- [Editor setup](editor-setup.md)
+- [Troubleshooting](troubleshooting.md)
+- [Migrate from 0.3](../migration/0.3-to-0.4.md)
 
-- [Installation](installation.md) — Install Zig and the CLI
-- [First game](first-game.md) — Run and modify the starter
-- [Project structure](project-structure.md) — Understand generated files
-- [Development workflow](development-workflow.md) — Edit, run, test
-- [Editor setup](editor-setup.md) — Set up your code editor
-- [Zig projects](zig-projects.md) — Use the public SDK when you need full access
-- [Troubleshooting](troubleshooting.md) — Resolve setup errors
+Existing 0.3 managed projects can use the [archived CLI documentation](../0.3/cli/README.md).

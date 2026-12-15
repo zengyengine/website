@@ -1,13 +1,5 @@
 # Package compatibility
 
-Verify engine/SDK version, Zig toolchain, target OS and architecture, and native ABI compatibility. The engine host ABI is 1.0; the separate physics backend ABI is 4. Static plugins share type identity with the host SDK and must compile against a matching version. A descriptive plugin manifest does not enforce all compatibility automatically. Pin a source revision, check dependency hashes where applicable and test installation in a clean consumer. Never assume all packages support headless mode, GPU features, or script providers.
+Check the package's supported Zengy SDK revision, Zig toolchain, target OS and architecture, native library requirements, and ABI version. Static extensions share Zig type identity with the SDK instance selected by the game, so their factories must use that same dependency. A package README does not automatically enforce compatibility: pin a release or commit and compile a clean consumer.
 
-## See also
-
-- [Using Packages](../using-packages.md)
-
-## Source reference
-
-- [src/core/abi.zig](https://github.com/zengyengine/zengy/blob/main/src/core/abi.zig)
-- [src/physics/backend/cabi.zig](https://github.com/zengyengine/zengy/blob/main/src/physics/backend/cabi.zig)
-- [tools/cli/plugin_manifest.zig](https://github.com/zengyengine/zengy/blob/main/tools/cli/plugin_manifest.zig)
+Verify headless support, GPU requirements, and scripting-provider compatibility separately. Native libraries should document their ABI and license and be shipped by the game project at the runtime path they expect.
