@@ -11,4 +11,4 @@ Record a session for reproducible input tests.
 
 ## Source reference
 
-- [src/platform/input/input.zig](https://github.com/zengyengine/zengy/blob/main/src/platform/input/input.zig)
+- [src/platform/input/input.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/platform/input/input.zig)

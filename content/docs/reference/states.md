@@ -11,5 +11,5 @@
 
 ## Source reference
 
-- [src/core/state/state.zig](https://github.com/zengyengine/zengy/blob/main/src/core/state/state.zig)
-- [src/zengy.zig](https://github.com/zengyengine/zengy/blob/main/src/zengy.zig)
+- [src/core/state/state.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/core/state/state.zig)
+- [src/zengy.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/zengy.zig)

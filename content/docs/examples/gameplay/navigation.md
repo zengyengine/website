@@ -10,4 +10,4 @@ Run `zig build run-advanced-navigation` and `zig build test-advanced-navigation`
 
 ## Source reference
 
-- [examples/plugins/advanced-navigation/main.zig](https://github.com/zengyengine/zengy/blob/main/examples/plugins/advanced-navigation/main.zig)
+- [examples/plugins/advanced-navigation/main.zig](https://github.com/zengyengine/zengy/blob/release/0.4/examples/plugins/advanced-navigation/main.zig)

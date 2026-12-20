@@ -2,7 +2,7 @@
 
 Describe a simple interface declaratively.
 
-Save an example as `menu.ui` and set `[game].ui = "menu.ui"` in the current runtime manifest:
+Markup comes from the optional [UI markup package](../../packages/official/ui-markup.md). Save an example as `menu.ui` and parse it with `ui_markup.parseIntoTree(allocator, source, tree)`. With the manifest-driven `zengy-runtime`, set `[game].ui = "menu.ui"` in `game.toml` and have your runtime composition's `loadUi` call the package; the default composition has no UI frontend and fails with `error.MissingUiFrontend`.
 
 ```xml
 <ui-document>
@@ -21,5 +21,5 @@ The frontend parses a small HTML-like subset into UiTree. Supported basic attrib
 
 ## Source reference
 
-- [packages/ui/markup/src/ui_markup.zig](https://github.com/zengyengine/ui-markup/blob/main/src/ui_markup.zig)
-- [apps/runtime/src/main.zig](https://github.com/zengyengine/zengy/blob/main/apps/runtime/src/main.zig)
+- [ui-markup: src/ui_markup.zig](https://github.com/zengyengine/ui-markup/blob/main/src/ui_markup.zig)
+- [examples/runtimes/zengy-runtime/src/main.zig](https://github.com/zengyengine/zengy/blob/release/0.4/examples/runtimes/zengy-runtime/src/main.zig)

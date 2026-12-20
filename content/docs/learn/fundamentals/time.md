@@ -11,5 +11,5 @@ Use `ctx.deltaSeconds()` for presentation/frame updates and `ctx.fixedDeltaSecon
 
 ## Source reference
 
-- [src/core/time.zig](https://github.com/zengyengine/zengy/blob/main/src/core/time.zig)
-- [src/core/scheduler.zig](https://github.com/zengyengine/zengy/blob/main/src/core/scheduler.zig)
+- [src/core/time.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/core/time.zig)
+- [src/core/scheduler.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/core/scheduler.zig)

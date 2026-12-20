@@ -17,5 +17,5 @@ This fragment assumes valid WAV bytes and an active audio provider. Retain handl
 
 ## Source reference
 
-- [src/audio/audio.zig](https://github.com/zengyengine/zengy/blob/main/src/audio/audio.zig)
-- [examples/visual-audio/main.zig](https://github.com/zengyengine/zengy/blob/main/examples/visual-audio/main.zig)
+- [src/audio/audio.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/audio/audio.zig)
+- [examples/visual-audio/main.zig](https://github.com/zengyengine/zengy/blob/release/0.4/examples/visual-audio/main.zig)

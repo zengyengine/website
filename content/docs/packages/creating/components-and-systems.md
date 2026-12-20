@@ -11,6 +11,6 @@ Register types using `app.registerComponent`; register systems using `app.addSys
 
 ## Source reference
 
-- [src/core/app.zig](https://github.com/zengyengine/zengy/blob/main/src/core/app.zig)
-- [src/core/scheduler.zig](https://github.com/zengyengine/zengy/blob/main/src/core/scheduler.zig)
-- [src/core/access.zig](https://github.com/zengyengine/zengy/blob/main/src/core/access.zig)
+- [src/core/app.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/core/app.zig)
+- [src/core/scheduler.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/core/scheduler.zig)
+- [src/core/access.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/core/access.zig)

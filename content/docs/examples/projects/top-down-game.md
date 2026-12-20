@@ -10,5 +10,5 @@ Run `zig build run-top-down-game` and `zig build test-top-down-game`. This examp
 
 ## Source reference
 
-- [examples/plugins/top-down-game/main.zig](https://github.com/zengyengine/zengy/blob/main/examples/plugins/top-down-game/main.zig)
-- [examples/gameplay-plugins/plugins.zig](https://github.com/zengyengine/zengy/blob/main/examples/gameplay-plugins/plugins.zig)
+- [examples/plugins/top-down-game/main.zig](https://github.com/zengyengine/zengy/blob/release/0.4/examples/plugins/top-down-game/main.zig)
+- [examples/gameplay-plugins/plugins.zig](https://github.com/zengyengine/zengy/blob/release/0.4/examples/gameplay-plugins/plugins.zig)

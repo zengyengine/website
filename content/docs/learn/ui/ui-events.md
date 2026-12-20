@@ -11,5 +11,5 @@ Set a button action string such as `game.play`; the UI tree publishes `ui.action
 
 ## Source reference
 
-- [src/ui/ui_core.zig](https://github.com/zengyengine/zengy/blob/main/src/ui/ui_core.zig)
-- [apps/runtime/src/main.zig](https://github.com/zengyengine/zengy/blob/main/apps/runtime/src/main.zig)
+- [src/ui/ui_core.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/ui/ui_core.zig)
+- [examples/runtimes/zengy-runtime/src/main.zig](https://github.com/zengyengine/zengy/blob/release/0.4/examples/runtimes/zengy-runtime/src/main.zig)

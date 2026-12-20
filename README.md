@@ -1,6 +1,6 @@
 # Zengy documentation website
 
-Documentation-first website using the Vinext App Router, Vite, React and TypeScript. The site follows the Cloudflare Workers setup used by the local `test/` Vinext scaffold. The public manual is an exact Markdown snapshot of `feat/physics` at `1ca549e`; the manifest version is 0.3.0, not a verified public release. All 252 supplied Markdown files remain in `content/`.
+Documentation-first website using the Vinext App Router, Vite, React and TypeScript. The site follows the Cloudflare Workers setup used by the local `test/` Vinext scaffold. The public manual in `content/docs/` documents the Zengy 0.4 SDK (engine branch `release/0.4`); the 0.3 CLI guides are kept under `content/docs/0.3/`.
 
 ## Run locally
 

@@ -11,4 +11,4 @@ Register with `app.registerComponent(T)` or `world.registerComponent(T)`. Dynami
 
 ## Source reference
 
-- [src/core/world.zig](https://github.com/zengyengine/zengy/blob/main/src/core/world.zig)
+- [src/core/world.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/core/world.zig)

@@ -13,6 +13,6 @@ Scene types include `Transform2D`, `Parent`, hierarchy links, incremental local/
 
 ## Source reference
 
-- [src/scene/scene.zig](https://github.com/zengyengine/zengy/blob/main/src/scene/scene.zig)
-- [src/scene/graph.zig](https://github.com/zengyengine/zengy/blob/main/src/scene/graph.zig)
-- [src/scene/incremental.zig](https://github.com/zengyengine/zengy/blob/main/src/scene/incremental.zig)
+- [src/scene/scene.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/scene/scene.zig)
+- [src/scene/graph.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/scene/graph.zig)
+- [src/scene/incremental.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/scene/incremental.zig)

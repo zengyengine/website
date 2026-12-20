@@ -10,5 +10,5 @@ Run `zig build run-headless`. The example creates 1,000 entities and updates pos
 
 ## Source reference
 
-- [examples/headless-ecs/main.zig](https://github.com/zengyengine/zengy/blob/main/examples/headless-ecs/main.zig)
-- [src/core/commands.zig](https://github.com/zengyengine/zengy/blob/main/src/core/commands.zig)
+- [examples/headless-ecs/main.zig](https://github.com/zengyengine/zengy/blob/release/0.4/examples/headless-ecs/main.zig)
+- [src/core/commands.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/core/commands.zig)

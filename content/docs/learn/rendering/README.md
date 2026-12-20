@@ -1,6 +1,6 @@
 # Rendering
 
-Use the desktop SDK for visual games. The source examples require a desktop build; the runtime starter only exposes a small drawing API.
+Use the desktop SDK profile (`.@"zengy-profile" = "desktop"`) for visual games. The engine's visual examples (the `run-visual-*` steps of the engine repository, such as `zig build run-visual-pbr`) need SDL3 and the wgpu-native SDK; the [starter](../../getting-started/first-game.md) draws with SDL3's 2D renderer and does not use the engine renderer described here.
 
 ## Contents
 

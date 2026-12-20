@@ -45,3 +45,8 @@ uses Jolt CharacterVirtual to follow a route around a static physical wall.
 
 See [official Navigation package](../packages/official/navigation.md) and
 [Character controller](../packages/official/character.md).
+
+## Source reference
+
+- [src/navigation/navigation.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/navigation/navigation.zig)
+- [navigation: src/agents.zig](https://github.com/zengyengine/navigation/blob/main/src/agents.zig)

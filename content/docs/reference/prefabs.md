@@ -12,11 +12,11 @@ The lifecycle is `unloaded -> preparing -> ready -> activating -> active -> deac
 
 Cancellation invalidates the generation immediately. If a worker has a ticket, acknowledge its completion with `completePreparation` or publish its stale result before requesting that region again; the retained asset references stay pinned until then. A stale result is discarded without disturbing a newer request. `failPreparation` reports a worker error and releases the region's retained assets.
 
-Call `update(world, io, budget)` at the scheduler's structural-mutation boundary. The entity, operation, and monotonic-time limits bound each update; set `max_work_ns` to zero to disable only the time limit. Regions are ordered by lifecycle urgency and authored priority, then receive work in short rounds so a large region does not monopolize all operations. `max_staged_entities` covers the retained prepared plan, its hidden entity copies during activation, and reservations for accepted work. `max_owned_entities` covers resident entities and ownership reservations. When capacity is unavailable, work waits or a plan that cannot fit the shared staging limit fails with `RegionExceedsCapacity`.
+Call `update(world, io, budget)` at the scheduler's structural-mutation boundary. The `UpdateBudget` entity, operation, and monotonic-time limits bound each update; set `max_work_ns` to zero to disable only the time limit. A failure local to one region is recorded while independent regions still progress, and `update` returns the first such error after the pass; allocation failures abort the update immediately. Regions are ordered by lifecycle urgency and authored priority, then receive work in short rounds so a large region does not monopolize all operations. The `CellStreamerOptions` limit `max_staged_entities` covers the retained prepared plan, its hidden entity copies during activation, and reservations for accepted work. `max_owned_entities` covers resident entities and ownership reservations. When capacity is unavailable, work waits or a plan that cannot fit the shared staging limit fails with `RegionExceedsCapacity`.
 
 Use `resourceCounts()` to inspect resident ownership, hidden staging, and both reservations when tuning those limits. The counters measure entity slots, not bytes inside game components or external resources.
 
-Activation incrementally creates entities behind a `World.VisibilityGate`, applies components and hierarchy links, resolves pending persistent references, and runs the activation callback before opening the gate. ECS queries and default world snapshots cannot see staged entities. An activation failure closes the gate and rolls back staged entities within later update budgets. `beginUnload` closes the gate, deactivates participants, captures game state, and removes entities in bounded batches. A dependent region must settle before its dependency can unload. A hook or despawn error leaves the lifecycle state available for retry and records the last error in `progress`.
+Activation incrementally creates entities behind a `VisibilityGate` (`zengy.VisibilityGate`), applies components and hierarchy links, resolves pending persistent references, and runs the activation callback before opening the gate. ECS queries and default world snapshots cannot see staged entities. An activation failure closes the gate and rolls back staged entities within later update budgets. `beginUnload` closes the gate, deactivates participants, captures game state, and removes entities in bounded batches. A dependent region must settle before its dependency can unload. A hook or despawn error leaves the lifecycle state available for retry and records the last error in `progress`.
 
 ## Integrating game services
 
@@ -39,5 +39,5 @@ For shutdown, call `beginShutdown`, continue `update`, and cancel or acknowledge
 
 ## Source reference
 
-- [src/scene/prefab/prefab.zig](https://github.com/zengyengine/zengy/blob/main/src/scene/prefab/prefab.zig)
-- [src/scene/prefab/streaming.zig](https://github.com/zengyengine/zengy/blob/main/src/scene/prefab/streaming.zig)
+- [src/scene/prefab/prefab.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/scene/prefab/prefab.zig)
+- [src/scene/prefab/streaming.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/scene/prefab/streaming.zig)

@@ -8,6 +8,6 @@ Use English names and comments, explicit allocator ownership and error propagati
 
 ## Source reference
 
-- [src/core/access.zig](https://github.com/zengyengine/zengy/blob/main/src/core/access.zig)
-- [src/core/app.zig](https://github.com/zengyengine/zengy/blob/main/src/core/app.zig)
-- [tools/ci/check_architecture.py](https://github.com/zengyengine/zengy/blob/main/tools/ci/check_architecture.py)
+- [src/core/access.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/core/access.zig)
+- [src/core/app.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/core/app.zig)
+- [tools/ci/check_architecture.py](https://github.com/zengyengine/zengy/blob/release/0.4/tools/ci/check_architecture.py)

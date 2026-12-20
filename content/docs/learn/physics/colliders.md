@@ -2,7 +2,7 @@
 
 Describe the shape of an entity for physics.
 
-Available primitive shapes are box (half-extents), sphere (radius) and capsule (radius and half-height). `Collider` has local translation and quaternion rotation. Supply positive finite dimensions. Visual mesh and collider are independent: a mesh alone does not collide. `ColliderOf` attaches a collider entity to a body for multi-collider setups, but neither official backend implements separate collider lifecycle in this revision. Complex mesh/heightfield and convex hull shapes are not in the core union.
+Available primitive shapes are box (half-extents), sphere (radius), capsule (radius and half-height) and cylinder (radius and half-height). `Collider` has local translation and quaternion rotation. Supply positive finite dimensions. Visual mesh and collider are independent: a mesh alone does not collide. `ColliderOf` attaches a collider entity to a body for multi-collider setups when the provider implements separate colliders (`supportsSeparateColliders()`; the Jolt provider does). Convex hulls, triangle meshes, heightfields and compounds are shape assets: create one with `PhysicsService.createShape` on a provider that advertises `shape_assets`, then use the returned handle as the `.asset` shape. `destroyShape` returns `ShapeInUse` while a body or collider still references it.
 
 ## See also
 
@@ -11,5 +11,5 @@ Available primitive shapes are box (half-extents), sphere (radius) and capsule (
 
 ## Source reference
 
-- [src/physics/components.zig](https://github.com/zengyengine/zengy/blob/main/src/physics/components.zig)
-- [src/physics/backend/interface.zig](https://github.com/zengyengine/zengy/blob/main/src/physics/backend/interface.zig)
+- [src/physics/components.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/physics/components.zig)
+- [src/physics/backend/interface.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/physics/backend/interface.zig)

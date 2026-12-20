@@ -11,6 +11,6 @@ Load supported sound data from a file or bytes.
 
 ## Source reference
 
-- [src/audio/audio.zig](https://github.com/zengyengine/zengy/blob/main/src/audio/audio.zig)
-- [src/audio/backends/sdl3/audio_sdl3.zig](https://github.com/zengyengine/zengy/blob/main/src/audio/backends/sdl3/audio_sdl3.zig)
-- [src/audio/backends/zaudio/audio_zaudio.zig](https://github.com/zengyengine/zengy/blob/main/src/audio/backends/zaudio/audio_zaudio.zig)
+- [src/audio/audio.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/audio/audio.zig)
+- [src/audio/backends/sdl3/audio_sdl3.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/audio/backends/sdl3/audio_sdl3.zig)
+- [src/audio/backends/zaudio/audio_zaudio.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/audio/backends/zaudio/audio_zaudio.zig)

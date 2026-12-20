@@ -11,5 +11,5 @@ Typed relationship sets represent edges between entities. Use their own insertio
 
 ## Source reference
 
-- [src/core/relationships.zig](https://github.com/zengyengine/zengy/blob/main/src/core/relationships.zig)
-- [src/scene/graph.zig](https://github.com/zengyengine/zengy/blob/main/src/scene/graph.zig)
+- [src/core/relationships.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/core/relationships.zig)
+- [src/scene/graph.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/scene/graph.zig)

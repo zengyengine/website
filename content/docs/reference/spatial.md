@@ -11,4 +11,4 @@ Types `Aabb2`, `Aabb3`, `Ray2`, `Ray3`, `Sphere3`, `Obb3`, `Plane3`; functions `
 
 ## Source reference
 
-- [src/core/spatial.zig](https://github.com/zengyengine/zengy/blob/main/src/core/spatial.zig)
+- [src/core/spatial.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/core/spatial.zig)

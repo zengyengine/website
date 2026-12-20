@@ -13,6 +13,6 @@ Use a compatible GPU/driver and window pixel size. The harness renders fixed PBR
 
 ## Source reference
 
-- [src/testing/render_regression.zig](https://github.com/zengyengine/zengy/blob/main/src/testing/render_regression.zig)
-- [examples/visual-pbr/main.zig](https://github.com/zengyengine/zengy/blob/main/examples/visual-pbr/main.zig)
-- [build/examples.zig](https://github.com/zengyengine/zengy/blob/main/build/examples.zig)
+- [src/testing/render_regression.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/testing/render_regression.zig)
+- [examples/visual-pbr/main.zig](https://github.com/zengyengine/zengy/blob/release/0.4/examples/visual-pbr/main.zig)
+- [build/examples.zig](https://github.com/zengyengine/zengy/blob/release/0.4/build/examples.zig)

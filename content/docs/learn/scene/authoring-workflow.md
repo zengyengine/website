@@ -6,10 +6,10 @@ Use Blender for source meshes and node hierarchies, export a GLB, and reference 
 
 - Set Blender to Metric and use one unit per meter. Apply mesh-space transforms before export when those transforms should belong to the geometry; keep object transforms for authored scene placement.
 - Use glTF's right-handed, Y-up coordinates. The importer reads the GLB transforms as authored and does not apply project-specific scale conversion.
-- Use mesh objects for renderable geometry and Blender's glTF PBR materials for base color, metallic, roughness, normal, occlusion, and emissive inputs. The typed importer currently reads mesh and material data.
+- Use mesh objects for renderable geometry and Blender's glTF PBR materials for base color, metallic, roughness, normal, occlusion, and emissive inputs. The typed importer reads meshes (including sparse accessors and morph targets), materials, the node hierarchy, skins, and animations. Triangle strips and fans become triangle lists; point and line primitives are imported, but `spawnGltfScene` skips them with a warning because the 3D renderer has no point or line pipeline.
 - The current typed importer does not import glTF cameras or light objects. Keep game cameras and lights in game data, or author empty marker nodes and map them through the application metadata hook. Node `extras` survive import; camera/light definitions and extension payloads do not have a typed runtime representation yet.
 - Author collider proxies as ordinary mesh or empty nodes with `extras.zengy.role = "collision-proxy"`. Put game-owned shape data in a namespace such as `extras.game.collider`; the engine preserves the JSON but does not create physics bodies. Keep proxy meshes out of visual geometry by filtering them in the game's import callback.
-- Give every node used by game data an explicit stable ID in `extras.zengy.stable_id`. Keep it unchanged when moving or renaming the node. Do not persist Blender names, glTF node array indices, or runtime entity handles as identity.
+- Give every node used by game data an explicit stable ID in `extras.zengy.stable_id`. Keep it unchanged when moving or renaming the node. Do not persist Blender names, glTF node array indices, or runtime entity handles as identity; names need not be unique, and `SceneInstance.findNode` returns the first node with a given name.
 - Keep source GLBs immutable during placement edits. Save placement transforms in a `zengy.scene-authoring/1` JSON document instead.
 
 ## Metadata convention

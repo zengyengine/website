@@ -11,4 +11,4 @@
 
 ## Source reference
 
-- [src/core/commands.zig](https://github.com/zengyengine/zengy/blob/main/src/core/commands.zig)
+- [src/core/commands.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/core/commands.zig)

@@ -10,4 +10,4 @@ Run `zig build run-rts-foundation` and `zig build test-rts-foundation`. The fram
 
 ## Source reference
 
-- [examples/plugins/rts-foundation/main.zig](https://github.com/zengyengine/zengy/blob/main/examples/plugins/rts-foundation/main.zig)
+- [examples/plugins/rts-foundation/main.zig](https://github.com/zengyengine/zengy/blob/release/0.4/examples/plugins/rts-foundation/main.zig)

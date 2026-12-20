@@ -21,4 +21,4 @@ Use deferred commands when a running query would otherwise be structurally modif
 
 ## Source reference
 
-- [src/core/world.zig](https://github.com/zengyengine/zengy/blob/main/src/core/world.zig)
+- [src/core/world.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/core/world.zig)

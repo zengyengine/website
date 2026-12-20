@@ -14,9 +14,9 @@ Scripting languages do not bind engine features one by one. A package that wants
 | Component | A reflected component that scripts may read and write by field. |
 | Event | Name plus a typed payload and a decoder from the engine event payload. |
 
-Types are `nil`, `boolean`, `int`, `float`, `string`, `vec2`, `vec3`, `vec4`, `entity`, `enumeration`, `optional`, `list` and `record`. Typed Zig helpers (`functionFrom`, `enumDescOf`, `recordDescOf`) derive descriptors and call thunks from ordinary Zig function signatures, so the descriptor cannot drift from the implementation.
+Types are `nil`, `boolean`, `int`, `float`, `string`, `vec2`, `vec3`, `vec4`, `entity`, `any`, `enumeration`, `optional`, `list` and `record` (`any` is a bounded dynamic value used by generic component field access; prefer concrete types for package APIs). Typed Zig helpers (`functionFrom`, `enumDescOf`, `recordDescOf`) derive descriptors and call thunks from ordinary Zig function signatures, so the descriptor cannot drift from the implementation.
 
-Registration is a transactional batch owned by one module: an invalid descriptor, a name that belongs to another owner or an unresolved enum/record reference rejects the whole batch and leaves the registry unchanged. Each name has a stable id and each signature a schema hash, so providers and tools can detect changes. When the owning module unloads, all of its descriptors and event subscriptions are revoked and later calls fail with a deterministic error.
+Registration is a transactional batch owned by one module: an invalid descriptor, a name that belongs to another owner, an unresolved enum/record reference or a component without a reflected schema in `App.types` rejects the whole batch and leaves the registry unchanged. Each name has a stable id and each signature a schema hash, so providers and tools can detect changes. Call `ApiRegistry.unregisterByOwner(owner_id)` from the owning module's stop and rollback hooks: it revokes all of its descriptors, event subscriptions and pending deferred calls. Later calls fail with `unknown_function`, and each revoked deferred call reports `cancelled` to its sink.
 
 A package registers only when the host provides the registry, and declares `engine.script.api/1` as an optional capability. Without a scripting host the package works unchanged as a plain Zig module.
 
@@ -24,12 +24,12 @@ A package registers only when the host provides the registry, and declares `engi
 
 ### 1. Package author: register descriptors in Zig
 
-Declare `engine.script.api/1` as an optional capability on your `engine.Module`, and register enums, records, functions, reflected components and events only when `ApiRegistry` is present:
+Declare `engine.script.api/1` as an optional capability on your `engine.Module`, and register enums, records, functions, reflected components and events only when `ApiRegistry` is present. A component must already have a reflected schema, for example from `app.registerReflectedComponent(Stamina)` in the module's build hook:
 
 ```zig
 const std = @import("std");
 const engine = @import("engine");
-const api = engine.scripting.script_api;
+const api = @import("zengy").scripting.host.api;
 
 pub const Exertion = enum(u8) {
     walk,
@@ -43,6 +43,7 @@ pub const SpentEvent = struct {
 };
 
 pub const Stamina = struct {
+    pub const reflection = .{ .namespace = "stamina", .name = "Stamina", .version = 1 };
     current: f32,
     max: f32,
 };
@@ -88,10 +89,10 @@ Every call is validated **before** the handler runs and the result is validated 
 
 - arity and parameter types, enum membership, list/string length, vector and entity types;
 - entity liveness and generation (a destroyed or recycled entity is a `stale_entity` error, never undefined behaviour);
-- thread affinity (`main` by default; render-thread affinity cannot be declared), scheduler phase for write access, required capability, and the `unsafe` flag;
+- thread affinity (`main` by default; render-thread affinity cannot be declared), scheduler phase (write access is refused during `reload` and `shutdown`, and a function may restrict itself to listed `phases`), required capability, and the `unsafe` flag;
 - recursion depth (limit 8) and a cancellation flag.
 
-Failures are structured errors with a code (`unknown_function`, `arity`, `type_mismatch`, `out_of_bounds`, `stale_entity`, `capability_unavailable`, `wrong_thread`, `phase_not_permitted`, `read_only`, `unexposed`, `recursion_limit`, `cancelled`, `handler_failed`, `invalid_result`, `unknown_event`) plus the function name and parameter. A handler may return any Zig error set; it becomes `handler_failed` with the function name.
+Failures are structured errors with a code (`unknown_function`, `arity`, `type_mismatch`, `out_of_bounds`, `stale_entity`, `capability_unavailable`, `wrong_thread`, `phase_not_permitted`, `read_only`, `unexposed`, `recursion_limit`, `cancelled`, `handler_failed`, `invalid_result`, `unknown_event`, `unknown_reference`, `stale_reference`) plus the function name and parameter. A handler may return any Zig error set; it becomes `handler_failed` with the function name.
 
 Hard limits: 16 arguments, lists of 1024 items, strings of 4096 bytes, value nesting depth 4, records of 32 fields.
 
@@ -105,7 +106,11 @@ Scripts are game code you ship, not a sandbox for hostile code. The registry pro
 
 ## Reload and lifecycle
 
-`ScriptingHost.reloadScript` replaces a module transactionally: the new module must load, expose the required entry points and accept the declared state schema; otherwise the old module stays live unchanged. On success the previous handle becomes stale permanently and event subscriptions move to the new module. `requestReload` queues a reload that the `script.apply_reloads` system applies at a safe boundary before update. An error policy chooses whether a failing script stays active (`propagate`) or is disabled until it is reloaded (`disable_script`).
+`ScriptingHost.reloadScript` replaces a module transactionally: the new module must load, expose the required entry points and accept the declared state schema; otherwise the old module, its subscriptions and its handle stay live unchanged. On success the previous handle becomes stale permanently, the old module's event subscriptions are revoked and those the new module made while loading stay active. `requestReload` queues a reload that the `script.apply_reloads` system applies at a safe boundary before update. An error policy chooses whether a failing script stays active (`propagate`) or is disabled until it is reloaded (`disable_script`). Unloading, reloading or disabling a script also revokes its direct event bus subscriptions and cancels its pending deferred calls, and a runtime whose `create` fails leaves no subscriptions behind.
+
+## Built-in `engine` namespace
+
+The scripting host registers an `engine` namespace through the same descriptors: `spawn`, `is_alive`, `log`, `emit_event`, `key_down`, `mouse_position`, `delta_seconds`, generic component access (`has_component`, `get_field`, `set_field`, `get_property`, `set_property`), asset references (`asset_load`, `asset_find`, `asset_uri`, `asset_state`) and scene node references (`scene_node`, `scene_resolve`). Component access reaches only components granted by a `ComponentDesc`.
 
 ## Writing a provider for another language
 

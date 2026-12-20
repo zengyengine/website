@@ -11,5 +11,5 @@ Create nodes once, then update text or visibility from gameplay systems. Read he
 
 ## Source reference
 
-- [examples/plugins/runtime-ui/plugin.zig](https://github.com/zengyengine/zengy/blob/main/examples/plugins/runtime-ui/plugin.zig)
-- [src/ui/ui_core.zig](https://github.com/zengyengine/zengy/blob/main/src/ui/ui_core.zig)
+- [examples/plugins/runtime-ui/plugin.zig](https://github.com/zengyengine/zengy/blob/release/0.4/examples/plugins/runtime-ui/plugin.zig)
+- [src/ui/ui_core.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/ui/ui_core.zig)
