@@ -1,6 +1,6 @@
 # User interface
 
-Create retained UI with UiTree, widgets, Plume or the minimal markup frontend.
+Create retained UI with UiTree, widgets, Plume or the optional UI markup package.
 
 ## Contents
 

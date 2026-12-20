@@ -11,5 +11,5 @@ Set consistent colors and visual spacing.
 
 ## Source reference
 
-- [src/ui/ui_core.zig](https://github.com/zengyengine/zengy/blob/main/src/ui/ui_core.zig)
-- [src/ui/plume/theme.zig](https://github.com/zengyengine/zengy/blob/main/src/ui/plume/theme.zig)
+- [src/ui/ui_core.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/ui/ui_core.zig)
+- [src/ui/plume/theme.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/ui/plume/theme.zig)

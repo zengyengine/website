@@ -22,5 +22,5 @@ A consumer calls `try app.addPlugin(HealthPlugin)` before initialization. Option
 
 ## Source reference
 
-- [src/core/app.zig](https://github.com/zengyengine/zengy/blob/main/src/core/app.zig)
-- [src/core/module_registry.zig](https://github.com/zengyengine/zengy/blob/main/src/core/module_registry.zig)
+- [src/core/app.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/core/app.zig)
+- [src/core/module_registry.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/core/module_registry.zig)

@@ -18,5 +18,5 @@ Use a static box for a floor, a dynamic sphere for falling objects, and kinemati
 
 ## Source reference
 
-- [src/physics/components.zig](https://github.com/zengyengine/zengy/blob/main/src/physics/components.zig)
-- [examples/physics/free_fall.zig](https://github.com/zengyengine/zengy/blob/main/examples/physics/free_fall.zig)
+- [src/physics/components.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/physics/components.zig)
+- [examples/physics/free_fall.zig](https://github.com/zengyengine/zengy/blob/release/0.4/examples/physics/free_fall.zig)

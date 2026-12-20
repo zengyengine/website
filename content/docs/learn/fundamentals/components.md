@@ -20,5 +20,5 @@ Register types before use. Read-only operations use `getConst`; mutable access c
 
 ## Source reference
 
-- [src/core/world.zig](https://github.com/zengyengine/zengy/blob/main/src/core/world.zig)
-- [src/core/app.zig](https://github.com/zengyengine/zengy/blob/main/src/core/app.zig)
+- [src/core/world.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/core/world.zig)
+- [src/core/app.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/core/app.zig)

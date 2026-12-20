@@ -11,5 +11,5 @@ Use camera `viewportToWorld` to create a world ray. Use the picking subsystem or
 
 ## Source reference
 
-- [src/interaction/picking/picking.zig](https://github.com/zengyengine/zengy/blob/main/src/interaction/picking/picking.zig)
-- [src/renderer/camera/camera.zig](https://github.com/zengyengine/zengy/blob/main/src/renderer/camera/camera.zig)
+- [src/interaction/picking/picking.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/interaction/picking/picking.zig)
+- [src/renderer/camera/camera.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/renderer/camera/camera.zig)

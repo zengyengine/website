@@ -15,4 +15,4 @@ In a system, `ctx.resources.get(Settings)` returns an optional mutable pointer. 
 
 ## Source reference
 
-- [src/core/resources.zig](https://github.com/zengyengine/zengy/blob/main/src/core/resources.zig)
+- [src/core/resources.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/core/resources.zig)

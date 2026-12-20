@@ -10,7 +10,7 @@ The pages below describe the provider's current scripting API. Confirm that each
 - [Lifecycle](lifecycle.md) — Optional callbacks
 - [Input](input.md) — Keyboard and pointer API
 - [Entities](entities.md) — Create and validate handles
-- [Events](events.md) — Send events
+- [Events](events.md) — Send events and subscribe to registry events
 - [Drawing](drawing.md) — Draw rectangles
-- [API reference](api-reference.md) — Supported functions
+- [API reference](api-reference.md) — Supported functions and registry namespaces
 - [Generated stubs](generated-modules.md) — Optional provider-owned editor files

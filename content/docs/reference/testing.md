@@ -11,6 +11,6 @@
 
 ## Source reference
 
-- [src/testing/testing_sdk.zig](https://github.com/zengyengine/zengy/blob/main/src/testing/testing_sdk.zig)
-- [src/testing/test_driver.zig](https://github.com/zengyengine/zengy/blob/main/src/testing/test_driver.zig)
-- [src/testing/render_regression.zig](https://github.com/zengyengine/zengy/blob/main/src/testing/render_regression.zig)
+- [src/testing/testing_sdk.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/testing/testing_sdk.zig)
+- [src/testing/test_driver.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/testing/test_driver.zig)
+- [src/testing/render_regression.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/testing/render_regression.zig)

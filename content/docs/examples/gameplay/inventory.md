@@ -10,4 +10,4 @@ Run `zig build test-gameplay-plugins`. Inspect `ItemStack`, `Inventory` and `Inv
 
 ## Source reference
 
-- [examples/gameplay-plugins/plugins.zig](https://github.com/zengyengine/zengy/blob/main/examples/gameplay-plugins/plugins.zig)
+- [examples/gameplay-plugins/plugins.zig](https://github.com/zengyengine/zengy/blob/release/0.4/examples/gameplay-plugins/plugins.zig)

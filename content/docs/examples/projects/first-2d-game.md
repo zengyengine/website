@@ -35,3 +35,15 @@ def update(dt):
     zengy.draw_rect(x, y, 32, 32, 0.2, 0.5, 1.0, 1.0)
     zengy.draw_rect(target_x, target_y, 32, 32, 0.3, 0.9, 0.4, 1.0)
 ```
+
+The engine's `visual-python` example renders the rectangles that scripts queue with `draw_rect`. From an engine checkout with the wgpu-native SDK installed, run it with `zig build run-visual-python -Dzengy-profile=desktop -Dofficial-integrations=true`.
+
+## See also
+
+- [Python input](../../learn/scripting/python/input.md)
+- [Python drawing](../../learn/scripting/python/drawing.md)
+
+## Source reference
+
+- [examples/visual-python](https://github.com/zengyengine/zengy/tree/release/0.4/examples/visual-python)
+- [scripting-python/src/stubs](https://github.com/zengyengine/scripting-python/tree/main/src/stubs)

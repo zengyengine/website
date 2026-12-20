@@ -12,7 +12,7 @@ The generic `ScriptingHost` is optional. A provider owns its VM, bindings, and l
 
 ## Custom runtime
 
-A game can own its `App` and bootstrap, or compose the optional runtime application with the providers selected by the project. Runtime composition is a project build decision. See the [runtime source documentation](https://github.com/zengyengine/zengy/blob/release/0.4/apps/runtime/README.md).
+A game can own its `App` and bootstrap, or build the optional manifest-driven `zengy-runtime` from the SDK dependency with the `createRuntime()` helper in the SDK's `build.zig`, passing a composition module with the providers selected by the project. Runtime composition is a project build decision. See the [runtime documentation](https://github.com/zengyengine/zengy/blob/release/0.4/examples/runtimes/README.md).
 
 ## Headless development
 

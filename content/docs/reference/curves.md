@@ -11,4 +11,4 @@
 
 ## Source reference
 
-- [src/core/curves.zig](https://github.com/zengyengine/zengy/blob/main/src/core/curves.zig)
+- [src/core/curves.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/core/curves.zig)

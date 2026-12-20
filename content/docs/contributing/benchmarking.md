@@ -13,5 +13,5 @@ Compare the same machine, workload, compiler and optimization mode. Use repeated
 
 ## Source reference
 
-- [benchmarks/main.zig](https://github.com/zengyengine/zengy/blob/main/benchmarks/main.zig)
-- [tools/ci/check_bench.sh](https://github.com/zengyengine/zengy/blob/main/tools/ci/check_bench.sh)
+- [benchmarks/main.zig](https://github.com/zengyengine/zengy/blob/release/0.4/benchmarks/main.zig)
+- [tools/ci/check_bench.sh](https://github.com/zengyengine/zengy/blob/release/0.4/tools/ci/check_bench.sh)

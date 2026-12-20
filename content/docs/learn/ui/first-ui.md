@@ -6,11 +6,11 @@ In an initialized Zig application with UI registered:
 
 ```zig
 const ui = zengy.ui.core;
-const tree = app.resources.get(ui.UiTree) orelse return error.MissingUi;
+const tree = ui.treeOf(app) orelse return error.MissingUi;
 const panel = try tree.createNode(null, .{ .id = "menu", .kind = .panel });
 _ = try tree.createNode(panel, .{ .id = "play", .kind = .button, .text = "Play", .action = "game.play" });
 ```
-The UI tree lays out and paints its nodes; desktop integration sends draw commands. Headless layout tests are possible without a window. Use node IDs for long-lived references instead of assuming raw indices remain valid.
+`treeOf` returns the tree owned by the UI module's `UiRuntime` resource (the tree is not a resource of its own). The UI tree lays out and paints its nodes; desktop integration sends draw commands. Headless layout tests are possible without a window. Use node IDs for long-lived references instead of assuming raw indices remain valid.
 
 ## See also
 
@@ -19,5 +19,5 @@ The UI tree lays out and paints its nodes; desktop integration sends draw comman
 
 ## Source reference
 
-- [src/ui/ui_core.zig](https://github.com/zengyengine/zengy/blob/main/src/ui/ui_core.zig)
-- [examples/visual-ui/main.zig](https://github.com/zengyengine/zengy/blob/main/examples/visual-ui/main.zig)
+- [src/ui/ui_core.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/ui/ui_core.zig)
+- [examples/visual-ui/main.zig](https://github.com/zengyengine/zengy/blob/release/0.4/examples/visual-ui/main.zig)

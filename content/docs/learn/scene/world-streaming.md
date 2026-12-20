@@ -42,5 +42,5 @@ Call `beginShutdown`, keep calling `update`, and complete or cancel outstanding 
 
 ## Source reference
 
-- [src/scene/prefab/streaming.zig](https://github.com/zengyengine/zengy/blob/main/src/scene/prefab/streaming.zig)
-- [examples/plugins/procedural-world/main.zig](https://github.com/zengyengine/zengy/blob/main/examples/plugins/procedural-world/main.zig)
+- [src/scene/prefab/streaming.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/scene/prefab/streaming.zig)
+- [examples/plugins/procedural-world/main.zig](https://github.com/zengyengine/zengy/blob/release/0.4/examples/plugins/procedural-world/main.zig)

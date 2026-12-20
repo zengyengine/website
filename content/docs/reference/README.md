@@ -12,14 +12,13 @@ zig build api-export
 zig build docs-check -Dzengy-profile=headless
 ```
 
-Outputs are written to `zig-out/docs/api/{headless,desktop}/index.html`, `zig-out/docs/api/packages/character/index.html`, `zig-out/docs/api-index.json`, `zig-out/docs/llms.txt`, and `zig-out/docs/ai/*.md`. SDK examples assume an initialized application unless stated otherwise.
+Outputs are written to `zig-out/docs/api/{headless,desktop}/index.html`, `zig-out/docs/api-index.json`, `zig-out/docs/llms.txt`, and `zig-out/docs/ai/*.md`. SDK examples assume an initialized application unless stated otherwise.
 
 ## Contents
 
-- [Navigation](navigation.md) — zengy.navigation
-
 - [SDK and profiles](sdk.md) — `@import("zengy")`
 - [Application](app.md) — `zengy.App`, `zengy.AppConfig`
+- [Sub-apps](sub-apps.md) — `zengy.core.SubApp`
 - [World and entities](world.md) — `zengy.World`, `zengy.EntityHandle`
 - [Components](components.md) — `zengy.core.world`
 - [Queries](queries.md) — `World.query(spec)`, `SystemContext.query(spec)`
@@ -40,11 +39,13 @@ Outputs are written to `zig-out/docs/api/{headless,desktop}/index.html`, `zig-ou
 - [Scene and transforms](scene.md) — `zengy.scene.graph`
 - [Prefabs and streaming](prefabs.md) — `zengy.scene.prefab`
 - [Physics API](physics.md) — `zengy.physics`
+- [Navigation](navigation.md) — `zengy.navigation`
 - [Renderer](renderer.md) — `zengy.renderer`
 - [Cameras](cameras.md) — `zengy.renderer.camera`
 - [Input](input.md) — `zengy.platform.input`, `platform.window`, `platform.haptics`
+- [Interaction](interaction.md) — `zengy.interaction.picking`
 - [Audio](audio.md) — `zengy.audio.core` (desktop), `zengy.audio` (headless)
-- [UI](ui.md) — `zengy.ui.core`, `widgets`, `plume`, `markup`
+- [UI](ui.md) — `zengy.ui.core`, `widgets`, `plume`, `zengy.ui_composition`
 - [Scripting host](scripting.md) — `zengy.scripting.host`
 - [Serialization](serialization.md) — `zengy.serialization.json`, `toml`
 - [Save-game persistence](persistence.md) — `zengy.serialization.persistence`
@@ -52,4 +53,4 @@ Outputs are written to `zig-out/docs/api/{headless,desktop}/index.html`, `zig-ou
 - [Plugin registration](plugins.md) — `zengy.App`
 - [Services](services.md) — `zengy.core.ServiceRegistry`
 - [Diagnostics](diagnostics.md) — `zengy.core.Diagnostics`, `zengy.diagnostics`
-- [Remote inspection](remote.md) — `zengy.remote`
+- [Remote inspection](remote.md) — optional `remote` package

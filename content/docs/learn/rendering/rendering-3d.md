@@ -11,5 +11,5 @@ A 3D scene needs an active camera, a mesh uploaded to the active device, and ent
 
 ## Source reference
 
-- [src/renderer/render_3d/render_3d.zig](https://github.com/zengyengine/zengy/blob/main/src/renderer/render_3d/render_3d.zig)
-- [examples/visual-3d/main.zig](https://github.com/zengyengine/zengy/blob/main/examples/visual-3d/main.zig)
+- [src/renderer/render_3d/render_3d.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/renderer/render_3d/render_3d.zig)
+- [examples/visual-3d/main.zig](https://github.com/zengyengine/zengy/blob/release/0.4/examples/visual-3d/main.zig)

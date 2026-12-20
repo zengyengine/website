@@ -11,5 +11,5 @@ Move controlled objects without ordinary dynamic authority.
 
 ## Source reference
 
-- [src/physics/components.zig](https://github.com/zengyengine/zengy/blob/main/src/physics/components.zig)
-- [packages/physics/jolt/src/physics_jolt.zig](https://github.com/zengyengine/physics-jolt/blob/main/src/physics_jolt.zig)
+- [src/physics/components.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/physics/components.zig)
+- [physics-jolt/src/physics_jolt.zig](https://github.com/zengyengine/physics-jolt/blob/main/src/physics_jolt.zig)

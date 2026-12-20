@@ -18,5 +18,5 @@ Add the transform needed by your selected light type and follow the PBR example.
 
 ## Source reference
 
-- [src/renderer/render_3d/pbr.zig](https://github.com/zengyengine/zengy/blob/main/src/renderer/render_3d/pbr.zig)
-- [examples/visual-pbr/main.zig](https://github.com/zengyengine/zengy/blob/main/examples/visual-pbr/main.zig)
+- [src/renderer/render_3d/pbr.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/renderer/render_3d/pbr.zig)
+- [examples/visual-pbr/main.zig](https://github.com/zengyengine/zengy/blob/release/0.4/examples/visual-pbr/main.zig)

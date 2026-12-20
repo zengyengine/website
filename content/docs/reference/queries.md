@@ -11,5 +11,5 @@ Specs declare `.read`, `.write` and applicable filters; returned query owns a bo
 
 ## Source reference
 
-- [src/core/world.zig](https://github.com/zengyengine/zengy/blob/main/src/core/world.zig)
-- [src/core/scheduler.zig](https://github.com/zengyengine/zengy/blob/main/src/core/scheduler.zig)
+- [src/core/world.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/core/world.zig)
+- [src/core/scheduler.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/core/scheduler.zig)

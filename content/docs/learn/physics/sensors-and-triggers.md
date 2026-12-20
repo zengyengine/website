@@ -2,7 +2,7 @@
 
 Represent a non-solid region such as a pickup zone.
 
-The `Sensor` component and `SensorEntered`/`SensorExited` contracts allow a provider to report overlap without physical response. Neither official solver currently advertises sensors. The reference backend demonstrates the contract in headless scenes. Until a production provider implements it, use a game-owned spatial test for simple trigger regions. Track previous/current membership to emit enter and exit only once.
+The `Sensor` component and `SensorEntered`/`SensorExited` contracts allow a provider to report overlap without physical response. Check the `sensors` and `sensor_events` capability flags; the Jolt provider advertises both, including sensors on separate `ColliderOf` collider entities. Sensor contacts arrive as `physics.sensor_entered` and `physics.sensor_exited` bus events. Spatial queries skip sensors unless `QueryFilter.include_sensors` is true. The reference backend demonstrates the contract in headless scenes. Without a sensor-capable provider, use a game-owned spatial test and track previous/current membership to emit enter and exit only once.
 
 ## See also
 
@@ -11,6 +11,6 @@ The `Sensor` component and `SensorEntered`/`SensorExited` contracts allow a prov
 
 ## Source reference
 
-- [src/physics/components.zig](https://github.com/zengyengine/zengy/blob/main/src/physics/components.zig)
-- [src/physics/collision/events.zig](https://github.com/zengyengine/zengy/blob/main/src/physics/collision/events.zig)
-- [examples/physics/kinematic_and_sensors.zig](https://github.com/zengyengine/zengy/blob/main/examples/physics/kinematic_and_sensors.zig)
+- [src/physics/components.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/physics/components.zig)
+- [src/physics/collision/events.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/physics/collision/events.zig)
+- [examples/physics/kinematic_and_sensors.zig](https://github.com/zengyengine/zengy/blob/release/0.4/examples/physics/kinematic_and_sensors.zig)

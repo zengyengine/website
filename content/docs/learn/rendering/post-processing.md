@@ -11,6 +11,6 @@ The Prism/PBR pipeline includes HDR-related exposure, tonemapping, screen transp
 
 ## Source reference
 
-- [src/bootstrap/profiles.zig](https://github.com/zengyengine/zengy/blob/main/src/bootstrap/profiles.zig)
-- [src/renderer/prism/README.md](https://github.com/zengyengine/zengy/blob/main/src/renderer/prism/README.md)
-- [src/renderer/render_3d/gpu/pbr/renderer.zig](https://github.com/zengyengine/zengy/blob/main/src/renderer/render_3d/gpu/pbr/renderer.zig)
+- [src/bootstrap/profiles.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/bootstrap/profiles.zig)
+- [src/renderer/prism/features/temporal.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/renderer/prism/features/temporal.zig)
+- [src/renderer/render_3d/gpu/pbr/renderer.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/renderer/render_3d/gpu/pbr/renderer.zig)

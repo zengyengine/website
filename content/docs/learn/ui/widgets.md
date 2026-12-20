@@ -11,6 +11,6 @@ Use `zengy.ui.widgets` and `zengy.ui.plume` for standard and higher-level widget
 
 ## Source reference
 
-- [src/ui/widgets/ui_widgets.zig](https://github.com/zengyengine/zengy/blob/main/src/ui/widgets/ui_widgets.zig)
-- [src/ui/plume/ui_plume.zig](https://github.com/zengyengine/zengy/blob/main/src/ui/plume/ui_plume.zig)
-- [examples/visual-plume/main.zig](https://github.com/zengyengine/zengy/blob/main/examples/visual-plume/main.zig)
+- [src/ui/widgets/ui_widgets.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/ui/widgets/ui_widgets.zig)
+- [src/ui/plume/ui_plume.zig](https://github.com/zengyengine/zengy/blob/release/0.4/src/ui/plume/ui_plume.zig)
+- [examples/visual-plume/main.zig](https://github.com/zengyengine/zengy/blob/release/0.4/examples/visual-plume/main.zig)
